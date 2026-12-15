@@ -15,6 +15,12 @@ on:
     paths:
       - openapi/v1/swagger.json
 
+# Each push from a generator restarts all five. Cancelling this generator's
+# older in-flight run leaves only the newest, which regenerates from the tip.
+concurrency:
+  group: generate-csharp-sdk-${{ github.head_ref }}
+  cancel-in-progress: true
+
 jobs:
   generate:
     runs-on: ubuntu-latest
@@ -22,11 +28,21 @@ jobs:
       contents: write
 
     steps:
+      # Push as the generator App, not GITHUB_TOKEN. A GITHUB_TOKEN push leaves
+      # the runs it starts (the other generators, the SDK tests) waiting for
+      # someone to approve them; an App push starts them like the sync PR does.
+      - name: Mint installation token for this repo
+        id: bot-token
+        uses: actions/create-github-app-token@v1
+        with:
+          app-id: ${{ vars.SDK_GENERATOR_APP_ID }}
+          private-key: ${{ secrets.SDK_GENERATOR_PRIVATE_KEY }}
+
       - name: Check out PR branch
         uses: actions/checkout@v4
         with:
           ref: ${{ github.head_ref }}
-          token: ${{ secrets.GITHUB_TOKEN }}
+          token: ${{ steps.bot-token.outputs.token }}
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -153,5 +169,16 @@ jobs:
             echo "No changes to generated SDK — skipping commit."
           else
             git commit -m "chore: regenerate C# SDK at v${NEXT_VERSION} from openapi/v1/swagger.json"
-            git push origin "HEAD:${HEAD_REF}"
+            # The five generators push to this branch at once, so a push can be
+            # rejected for a sibling's commit. Each one only touches its own
+            # sdks/ folder, so rebasing onto the branch never conflicts.
+            for attempt in 1 2 3 4 5; do
+              if git pull --rebase origin "$HEAD_REF" && git push origin "HEAD:${HEAD_REF}"; then
+                exit 0
+              fi
+              echo "Push attempt $attempt failed; retrying."
+              sleep $((attempt * 5))
+            done
+            echo "::error::Could not push the generated SDK to ${HEAD_REF} after 5 attempts."
+            exit 1
           fi
