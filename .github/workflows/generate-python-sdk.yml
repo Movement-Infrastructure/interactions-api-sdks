@@ -32,9 +32,9 @@ jobs:
       contents: write
 
     steps:
-      # Push as the generator App, not GITHUB_TOKEN. A GITHUB_TOKEN push leaves
-      # the runs it starts (the other generators, the SDK tests) waiting for
-      # someone to approve them; an App push starts them like the sync PR does.
+      # Runs started by a GITHUB_TOKEN push (the other generators, the SDK
+      # tests) wait for someone to approve them. Runs started by the generator
+      # App's push start on their own, as the sync PR's do.
       - name: Mint installation token for this repo
         id: bot-token
         uses: actions/create-github-app-token@v1
@@ -178,9 +178,10 @@ jobs:
             echo "No changes to generated SDK — skipping commit."
           else
             git commit -m "chore: regenerate Python SDK at v${NEXT_VERSION} from openapi/v1/swagger.json"
-            # The five generators push to this branch at once, so a push can be
-            # rejected for a sibling's commit. Each one only touches its own
-            # sdks/ folder, so rebasing onto the branch never conflicts.
+            # All five generators push to this branch at the same time, and a
+            # push fails when another generator's commit got there first. Each
+            # generator commits only its own sdks/ folder, which keeps the
+            # rebase conflict-free.
             for attempt in 1 2 3 4 5; do
               if git pull --rebase origin "$HEAD_REF" && git push origin "HEAD:${HEAD_REF}"; then
                 exit 0
