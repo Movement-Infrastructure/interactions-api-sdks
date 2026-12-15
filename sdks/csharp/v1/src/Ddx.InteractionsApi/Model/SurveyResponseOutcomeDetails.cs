@@ -34,9 +34,9 @@ namespace Ddx.InteractionsApi.Model
     public partial class SurveyResponseOutcomeDetails : IValidatableObject
     {
         /// <summary>
-        /// Describes whether this outcome detail is being created, deleted, or updated. Which operations are accepted varies by outcome type. Defaults to create.
+        /// Describes whether this outcome detail is being created, deleted, or updated. Defaults to create.
         /// </summary>
-        /// <value>Describes whether this outcome detail is being created, deleted, or updated. Which operations are accepted varies by outcome type. Defaults to create.</value>
+        /// <value>Describes whether this outcome detail is being created, deleted, or updated. Defaults to create.</value>
         [JsonConverter(typeof(StringEnumConverter))]
         public enum OperationEnum
         {
@@ -55,9 +55,9 @@ namespace Ddx.InteractionsApi.Model
 
 
         /// <summary>
-        /// Describes whether this outcome detail is being created, deleted, or updated. Which operations are accepted varies by outcome type. Defaults to create.
+        /// Describes whether this outcome detail is being created, deleted, or updated. Defaults to create.
         /// </summary>
-        /// <value>Describes whether this outcome detail is being created, deleted, or updated. Which operations are accepted varies by outcome type. Defaults to create.</value>
+        /// <value>Describes whether this outcome detail is being created, deleted, or updated. Defaults to create.</value>
         [DataMember(Name = "operation", EmitDefaultValue = false)]
         public OperationEnum? Operation { get; set; }
         /// <summary>
@@ -68,7 +68,7 @@ namespace Ddx.InteractionsApi.Model
         /// <summary>
         /// Initializes a new instance of the <see cref="SurveyResponseOutcomeDetails" /> class.
         /// </summary>
-        /// <param name="operation">Describes whether this outcome detail is being created, deleted, or updated. Which operations are accepted varies by outcome type. Defaults to create..</param>
+        /// <param name="operation">Describes whether this outcome detail is being created, deleted, or updated. Defaults to create..</param>
         /// <param name="type">This field categorizes the type of detailed outcome information being provided..</param>
         /// <param name="value">value (required).</param>
         public SurveyResponseOutcomeDetails(OperationEnum? operation = default(OperationEnum?), string type = default(string), SurveyResponse value = default(SurveyResponse))

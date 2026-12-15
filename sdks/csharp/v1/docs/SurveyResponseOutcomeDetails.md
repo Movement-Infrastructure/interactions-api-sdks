@@ -5,7 +5,7 @@ Represents a survey question and response obtained from an interaction.
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Operation** | **string** | Describes whether this outcome detail is being created, deleted, or updated. Which operations are accepted varies by outcome type. Defaults to create. | [optional] 
+**Operation** | **string** | Describes whether this outcome detail is being created, deleted, or updated. Defaults to create. | [optional] 
 **Type** | **string** | This field categorizes the type of detailed outcome information being provided. | [optional] 
 **Value** | [**SurveyResponse**](SurveyResponse.md) |  | 
 

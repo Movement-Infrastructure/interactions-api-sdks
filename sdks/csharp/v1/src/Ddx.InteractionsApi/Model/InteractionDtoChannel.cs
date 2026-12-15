@@ -30,7 +30,7 @@ using System.Reflection;
 namespace Ddx.InteractionsApi.Model
 {
     /// <summary>
-    /// Channel-of-contact details used during the outreach attempt.  If the &#x60;type&#x60; is recognized as an Address Channel (type &#x3D; \&quot;address\&quot;), the &#x60;value&#x60; will be deserialized to that object type.  Other string-based types have specific validation documented in the \&quot;Channel\&quot; section below, like \&quot;phone_number\&quot;.  If the &#x60;type&#x60; is unrecognized, the payload will be deserialized to an unvalidated, loosely typed object for flexibility.
+    /// Channel-of-contact details used during the outreach attempt. If the &#x60;type&#x60; is recognized as an Address Channel (type &#x3D; \&quot;address\&quot;), the &#x60;value&#x60; will be deserialized to that object type. Other string-based types have specific validation documented in the \&quot;Channel\&quot; section below, like \&quot;phone_number\&quot;. If the &#x60;type&#x60; is unrecognized, the payload will be deserialized to an unvalidated, loosely typed object for flexibility.
     /// </summary>
     [JsonConverter(typeof(InteractionDtoChannelJsonConverter))]
     [DataContract(Name = "InteractionDto_channel")]

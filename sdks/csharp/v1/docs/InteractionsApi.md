@@ -16,7 +16,7 @@ All URIs are relative to *https://api.movementinfrastructure.org*
 
 Get Exchange pipeline statuses by correlation or interaction ID
 
-Returns Exchange pipeline statuses filtered by either correlationId or interactionId.  Supports cursor-based pagination.
+Returns Exchange pipeline statuses filtered by either correlationId or interactionId. Supports cursor-based pagination.
 
 ### Example
 ```csharp
@@ -124,7 +124,7 @@ catch (ApiException e)
 
 Get Exchange pipeline statuses by date range
 
-Returns Exchange pipeline statuses for interactions published within the specified date range.  Supports cursor-based pagination. Maximum date range is 30 days.
+Returns Exchange pipeline statuses for interactions published within the specified date range. Supports cursor-based pagination. Maximum date range is 30 days.
 
 ### Example
 ```csharp
@@ -335,7 +335,7 @@ catch (ApiException e)
 
 Post interactions data
 
-This endpoint is used to post interactions data to the Interactions API that will be published to Pub/Sub.  A maximum of 100 interactions can be submitted per request.
+This endpoint is used to post interactions data to the Interactions API that will be published to Pub/Sub. A maximum of 100 interactions can be submitted per request.
 
 ### Example
 ```csharp
@@ -467,7 +467,7 @@ namespace Example
             var apiInstance = new InteractionsApi(httpClient, config, httpClientHandler);
             var version = "\"1\"";  // string |  (default to "1")
             var startDate = DateTime.Parse("2013-10-20T19:20:30+01:00");  // DateTime? | Beginning of date range to show transactions for (inclusive). Must be provided in UTC, and be within 30 days of endDate. (optional) 
-            var endDate = DateTime.Parse("2013-10-20T19:20:30+01:00");  // DateTime? | End of date range to show transactions for (inclusive). Defaults to current date/time if not provided. Must be provided in UTC if specified,              and be within 30 days of startDate. (optional) 
+            var endDate = DateTime.Parse("2013-10-20T19:20:30+01:00");  // DateTime? | End of date range to show transactions for (inclusive). Defaults to current date/time if not provided. Must be provided in UTC if specified,             and be within 30 days of startDate. (optional) 
             var showOnlyFailedTransactions = true;  // bool? | When true, will return only transactions with Failed, Invalid, or Duplicate status. True by default. (optional)  (default to true)
 
             try
@@ -513,7 +513,7 @@ catch (ApiException e)
 |------|------|-------------|-------|
 | **version** | **string** |  | [default to &quot;1&quot;] |
 | **startDate** | **DateTime?** | Beginning of date range to show transactions for (inclusive). Must be provided in UTC, and be within 30 days of endDate. | [optional]  |
-| **endDate** | **DateTime?** | End of date range to show transactions for (inclusive). Defaults to current date/time if not provided. Must be provided in UTC if specified,              and be within 30 days of startDate. | [optional]  |
+| **endDate** | **DateTime?** | End of date range to show transactions for (inclusive). Defaults to current date/time if not provided. Must be provided in UTC if specified,             and be within 30 days of startDate. | [optional]  |
 | **showOnlyFailedTransactions** | **bool?** | When true, will return only transactions with Failed, Invalid, or Duplicate status. True by default. | [optional] [default to true] |
 
 ### Return type
