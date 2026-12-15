@@ -4,7 +4,7 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**ActivistCodeId** | Pointer to **NullableString** | Unique identifier for an activist code;  the value may be retrieved from the system that sourced the activist code | [optional] 
+**ActivistCodeId** | Pointer to **NullableString** | Unique identifier for an activist code; the value may be retrieved from the system that sourced the activist code | [optional] 
 **Text** | **string** | The question or information prompted during the interaction | 
 
 ## Methods

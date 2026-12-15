@@ -6,8 +6,8 @@ Represents canvasser details for the individual who conducted the outreach attem
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**type** | **str** | Type of the canvasser identifier specified in &#39;id&#39;.  Required when Canvasser is provided. | 
-**id** | **str** | The actual canvasser identifier used during the outreach attempt.  Examples: user ID, employee number, volunteer ID, etc.  Required when Canvasser is provided. | 
+**type** | **str** | Type of the canvasser identifier specified in &#39;id&#39;. Required when Canvasser is provided. | 
+**id** | **str** | The actual canvasser identifier used during the outreach attempt. Examples: user ID, employee number, volunteer ID, etc. Required when Canvasser is provided. | 
 
 ## Example
 

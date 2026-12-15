@@ -43,7 +43,7 @@ namespace Ddx.InteractionsApi.Model
         /// </summary>
         /// <param name="id">Unique identifier for the destination (required).</param>
         /// <param name="name">Display name for the destination.</param>
-        /// <param name="isVanDestination">Indicator of whether the destination integrates with NGP VAN  and requires an associated VAN External API Key.</param>
+        /// <param name="isVanDestination">Indicator of whether the destination integrates with NGP VAN and requires an associated VAN External API Key.</param>
         public SimpleDestinationDto(int id = default(int), string name = default(string), bool isVanDestination = default(bool))
         {
             this.Id = id;
@@ -66,9 +66,9 @@ namespace Ddx.InteractionsApi.Model
         public string Name { get; set; }
 
         /// <summary>
-        /// Indicator of whether the destination integrates with NGP VAN  and requires an associated VAN External API Key
+        /// Indicator of whether the destination integrates with NGP VAN and requires an associated VAN External API Key
         /// </summary>
-        /// <value>Indicator of whether the destination integrates with NGP VAN  and requires an associated VAN External API Key</value>
+        /// <value>Indicator of whether the destination integrates with NGP VAN and requires an associated VAN External API Key</value>
         [DataMember(Name = "isVanDestination", EmitDefaultValue = true)]
         public bool IsVanDestination { get; set; }
 

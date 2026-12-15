@@ -22,9 +22,9 @@ var _ MappedNullable = &PersonIdentifier{}
 
 // PersonIdentifier Represents a person involved in an interaction, including their identifier and optional contact information.
 type PersonIdentifier struct {
-	// A primary identifier for tracking individual voters. This can be an integer (e.g. for DNC person_ids),  a string (for UUIDs, phone numbers), or other identifier formats depending on the source system.  Used to link voter records across different data sources and track in-state voter history over time.
+	// A primary identifier for tracking individual voters. This can be an integer (e.g. for DNC person_ids), a string (for UUIDs, phone numbers), or other identifier formats depending on the source system. Used to link voter records across different data sources and track in-state voter history over time.
 	Id string `json:"id"`
-	// Type of identifier or source system that generated the id.  Examples include \"VAN\", \"phone\", \"slimCRM\", \"DNC\", \"SOS\", etc.   This field indicates the origin or authority of the person identifier.
+	// Type of identifier or source system that generated the id. Examples include \"VAN\", \"phone\", \"slimCRM\", \"DNC\", \"SOS\", etc.  This field indicates the origin or authority of the person identifier.
 	Type string `json:"type"`
 }
 

@@ -53,22 +53,22 @@ namespace Ddx.InteractionsApi.Model
         /// <summary>
         /// Initializes a new instance of the <see cref="InteractionDto" /> class.
         /// </summary>
-        /// <param name="interactionId">Optional ID used to identify a specific interaction.  This ID should only be provided in the initial request when re-sending data, and must use DDx-provided  interactionId value. If an existing ID is not provided to mark the interaction as a retry, Interactions API  will populate this ID field and include it in the response for future use if the interaction needs to be re-sent..</param>
-        /// <param name="person">Optional array of person identifiers representing all IDs from any vendor system for the person interacted with. Each identifier can  contain an ID and type of ID indicating source system. If contact information for a person involved in the interaction is not provided, at least one ID is required.   A maximum of 100 IDs are allowed per interaction.  An ID of type &#39;VAN&#39; must be present if VAN is included as a destination, even if contact information is provided. Each person identifier type can appear at most once  in the array (i.e. no duplicate types are allowed)..</param>
+        /// <param name="interactionId">Optional ID used to identify a specific interaction. This ID should only be provided in the initial request when re-sending data, and must use DDx-provided interactionId value. If an existing ID is not provided to mark the interaction as a retry, Interactions API will populate this ID field and include it in the response for future use if the interaction needs to be re-sent..</param>
+        /// <param name="person">Optional array of person identifiers representing all IDs from any vendor system for the person interacted with. Each identifier can contain an ID and type of ID indicating source system. If contact information for a person involved in the interaction is not provided, at least one ID is required.  A maximum of 100 IDs are allowed per interaction. An ID of type &#39;VAN&#39; must be present if VAN is included as a destination, even if contact information is provided. Each person identifier type can appear at most once in the array (i.e. no duplicate types are allowed)..</param>
         /// <param name="contactInfo">contactInfo.</param>
         /// <param name="channel">channel.</param>
-        /// <param name="stateCode">2-character US state postal abbreviation (e.g., AL, WY).  Use \&quot;NA\&quot; when the state is unknown.  Must be a valid uppercase state code. (required).</param>
-        /// <param name="attemptDateTime">The date and time when the outreach attempt occurred, as reported by the vendor  and normalized to Coordinated Universal Time (UTC). (required).</param>
+        /// <param name="stateCode">2-character US state postal abbreviation (e.g., AL, WY). Use \&quot;NA\&quot; when the state is unknown. Must be a valid uppercase state code. (required).</param>
+        /// <param name="attemptDateTime">The date and time when the outreach attempt occurred, as reported by the vendor and normalized to Coordinated Universal Time (UTC). (required).</param>
         /// <param name="method">method (required).</param>
-        /// <param name="committee">Array of entities (campaign, state party, etc.) that conducted or logged the outreach attempt.  Committee objects consist of a type and an identifier, and at least one committee must be provided. (required).</param>
-        /// <param name="canvasser">Array of canvasser details for the individual who conducted the outreach attempt, as reported by the vendor.  Optional object containing identifier and identifier type..</param>
-        /// <param name="vendorSource">Canonical name of the vendor or tool used to facilitate the outreach attempt.  This field reflects the platform through which the contact was made, not necessarily where the data was ingested from. (required).</param>
+        /// <param name="committee">Array of entities (campaign, state party, etc.) that conducted or logged the outreach attempt. Committee objects consist of a type and an identifier, and at least one committee must be provided. (required).</param>
+        /// <param name="canvasser">Array of canvasser details for the individual who conducted the outreach attempt, as reported by the vendor. Optional object containing identifier and identifier type..</param>
+        /// <param name="vendorSource">Canonical name of the vendor or tool used to facilitate the outreach attempt. This field reflects the platform through which the contact was made, not necessarily where the data was ingested from. (required).</param>
         /// <param name="outcome">outcome (required).</param>
-        /// <param name="outcomesDetailed">Optional array of objects that provide additional context around the results of an interaction, such as activist codes or survey responses.  If the type is recognized as an Activist Code Outcome (type &#x3D; \&quot;activist_code\&quot;),  Communication Consent Outcome (type &#x3D; \&quot;communication_consent\&quot;), Survey Response Outcome  (type &#x3D; \&quot;survey_response\&quot;), or Event Signup (type &#x3D; \&quot;event_signup\&quot;) it will be deserialized to that type.  If the type is unrecognized, it will be deserialized to an unvalidated, loosely typed object for flexibility..</param>
-        /// <param name="threadId">Unique identifier for interactions that took place during the same conversation or set of conversations.  Used to group related interactions together. Maximum length of 100 characters..</param>
-        /// <param name="jsonMetadata">Additional metadata in JSON format related to the interaction.  Must be valid JSON when provided. Can contain arbitrary structured data relevant to the interaction..</param>
+        /// <param name="outcomesDetailed">Optional array of objects that provide additional context around the results of an interaction, such as activist codes or survey responses. If the type is recognized as an Activist Code Outcome (type &#x3D; \&quot;activist_code\&quot;), Communication Consent Outcome (type &#x3D; \&quot;communication_consent\&quot;), Survey Response Outcome (type &#x3D; \&quot;survey_response\&quot;), or Event Signup (type &#x3D; \&quot;event_signup\&quot;) it will be deserialized to that type. If the type is unrecognized, it will be deserialized to an unvalidated, loosely typed object for flexibility. Type validation for some fields may be narrower based on destination; for example, survey response &#x60;questionId&#x60; and &#x60;responseId&#x60; must be integers when sent to VAN or DDx Exchange. See [VAN Canvass Responses as a Destination](/docs/detailed-guide-integrating-with-van-canvass-response-endpoint) and [DDx Exchange as a Destination](/docs/tech-partners-detailed-guide-integrating-with-ddx-exchange)..</param>
+        /// <param name="threadId">Unique identifier for interactions that took place during the same conversation or set of conversations. Used to group related interactions together. Maximum length of 100 characters..</param>
+        /// <param name="jsonMetadata">Additional metadata in JSON format related to the interaction. Must be valid JSON when provided. Can contain arbitrary structured data relevant to the interaction..</param>
         /// <param name="vanFields">vanFields.</param>
-        /// <param name="initiative">Optional array of initiatives associated with the interaction, such as campaign IDs.  Each initiative can contain a type and an identifier..</param>
+        /// <param name="initiative">Optional array of initiatives associated with the interaction, such as campaign IDs. Each initiative can contain a type and an identifier..</param>
         public InteractionDto(Guid interactionId = default(Guid), List<PersonIdentifier> person = default(List<PersonIdentifier>), ContactInfo contactInfo = default(ContactInfo), InteractionDtoChannel channel = default(InteractionDtoChannel), string stateCode = default(string), DateTime attemptDateTime = default(DateTime), ContactMethod method = default(ContactMethod), List<CommitteeDetails> committee = default(List<CommitteeDetails>), List<CanvasserDetails> canvasser = default(List<CanvasserDetails>), string vendorSource = default(string), Outcome outcome = default(Outcome), List<InteractionDtoOutcomesDetailedInner> outcomesDetailed = default(List<InteractionDtoOutcomesDetailedInner>), string threadId = default(string), string jsonMetadata = default(string), InteractionVanFieldsDto vanFields = default(InteractionVanFieldsDto), List<InitiativeDto> initiative = default(List<InitiativeDto>))
         {
             // to ensure "stateCode" is required (not null)
@@ -105,16 +105,16 @@ namespace Ddx.InteractionsApi.Model
         }
 
         /// <summary>
-        /// Optional ID used to identify a specific interaction.  This ID should only be provided in the initial request when re-sending data, and must use DDx-provided  interactionId value. If an existing ID is not provided to mark the interaction as a retry, Interactions API  will populate this ID field and include it in the response for future use if the interaction needs to be re-sent.
+        /// Optional ID used to identify a specific interaction. This ID should only be provided in the initial request when re-sending data, and must use DDx-provided interactionId value. If an existing ID is not provided to mark the interaction as a retry, Interactions API will populate this ID field and include it in the response for future use if the interaction needs to be re-sent.
         /// </summary>
-        /// <value>Optional ID used to identify a specific interaction.  This ID should only be provided in the initial request when re-sending data, and must use DDx-provided  interactionId value. If an existing ID is not provided to mark the interaction as a retry, Interactions API  will populate this ID field and include it in the response for future use if the interaction needs to be re-sent.</value>
+        /// <value>Optional ID used to identify a specific interaction. This ID should only be provided in the initial request when re-sending data, and must use DDx-provided interactionId value. If an existing ID is not provided to mark the interaction as a retry, Interactions API will populate this ID field and include it in the response for future use if the interaction needs to be re-sent.</value>
         [DataMember(Name = "interactionId", EmitDefaultValue = false)]
         public Guid InteractionId { get; set; }
 
         /// <summary>
-        /// Optional array of person identifiers representing all IDs from any vendor system for the person interacted with. Each identifier can  contain an ID and type of ID indicating source system. If contact information for a person involved in the interaction is not provided, at least one ID is required.   A maximum of 100 IDs are allowed per interaction.  An ID of type &#39;VAN&#39; must be present if VAN is included as a destination, even if contact information is provided. Each person identifier type can appear at most once  in the array (i.e. no duplicate types are allowed).
+        /// Optional array of person identifiers representing all IDs from any vendor system for the person interacted with. Each identifier can contain an ID and type of ID indicating source system. If contact information for a person involved in the interaction is not provided, at least one ID is required.  A maximum of 100 IDs are allowed per interaction. An ID of type &#39;VAN&#39; must be present if VAN is included as a destination, even if contact information is provided. Each person identifier type can appear at most once in the array (i.e. no duplicate types are allowed).
         /// </summary>
-        /// <value>Optional array of person identifiers representing all IDs from any vendor system for the person interacted with. Each identifier can  contain an ID and type of ID indicating source system. If contact information for a person involved in the interaction is not provided, at least one ID is required.   A maximum of 100 IDs are allowed per interaction.  An ID of type &#39;VAN&#39; must be present if VAN is included as a destination, even if contact information is provided. Each person identifier type can appear at most once  in the array (i.e. no duplicate types are allowed).</value>
+        /// <value>Optional array of person identifiers representing all IDs from any vendor system for the person interacted with. Each identifier can contain an ID and type of ID indicating source system. If contact information for a person involved in the interaction is not provided, at least one ID is required.  A maximum of 100 IDs are allowed per interaction. An ID of type &#39;VAN&#39; must be present if VAN is included as a destination, even if contact information is provided. Each person identifier type can appear at most once in the array (i.e. no duplicate types are allowed).</value>
         [DataMember(Name = "person", EmitDefaultValue = true)]
         public List<PersonIdentifier> Person { get; set; }
 
@@ -131,58 +131,58 @@ namespace Ddx.InteractionsApi.Model
         public InteractionDtoChannel Channel { get; set; }
 
         /// <summary>
-        /// 2-character US state postal abbreviation (e.g., AL, WY).  Use \&quot;NA\&quot; when the state is unknown.  Must be a valid uppercase state code.
+        /// 2-character US state postal abbreviation (e.g., AL, WY). Use \&quot;NA\&quot; when the state is unknown. Must be a valid uppercase state code.
         /// </summary>
-        /// <value>2-character US state postal abbreviation (e.g., AL, WY).  Use \&quot;NA\&quot; when the state is unknown.  Must be a valid uppercase state code.</value>
+        /// <value>2-character US state postal abbreviation (e.g., AL, WY). Use \&quot;NA\&quot; when the state is unknown. Must be a valid uppercase state code.</value>
         [DataMember(Name = "stateCode", IsRequired = true, EmitDefaultValue = true)]
         public string StateCode { get; set; }
 
         /// <summary>
-        /// The date and time when the outreach attempt occurred, as reported by the vendor  and normalized to Coordinated Universal Time (UTC).
+        /// The date and time when the outreach attempt occurred, as reported by the vendor and normalized to Coordinated Universal Time (UTC).
         /// </summary>
-        /// <value>The date and time when the outreach attempt occurred, as reported by the vendor  and normalized to Coordinated Universal Time (UTC).</value>
+        /// <value>The date and time when the outreach attempt occurred, as reported by the vendor and normalized to Coordinated Universal Time (UTC).</value>
         [DataMember(Name = "attemptDateTime", IsRequired = true, EmitDefaultValue = true)]
         public DateTime AttemptDateTime { get; set; }
 
         /// <summary>
-        /// Array of entities (campaign, state party, etc.) that conducted or logged the outreach attempt.  Committee objects consist of a type and an identifier, and at least one committee must be provided.
+        /// Array of entities (campaign, state party, etc.) that conducted or logged the outreach attempt. Committee objects consist of a type and an identifier, and at least one committee must be provided.
         /// </summary>
-        /// <value>Array of entities (campaign, state party, etc.) that conducted or logged the outreach attempt.  Committee objects consist of a type and an identifier, and at least one committee must be provided.</value>
+        /// <value>Array of entities (campaign, state party, etc.) that conducted or logged the outreach attempt. Committee objects consist of a type and an identifier, and at least one committee must be provided.</value>
         [DataMember(Name = "committee", IsRequired = true, EmitDefaultValue = true)]
         public List<CommitteeDetails> Committee { get; set; }
 
         /// <summary>
-        /// Array of canvasser details for the individual who conducted the outreach attempt, as reported by the vendor.  Optional object containing identifier and identifier type.
+        /// Array of canvasser details for the individual who conducted the outreach attempt, as reported by the vendor. Optional object containing identifier and identifier type.
         /// </summary>
-        /// <value>Array of canvasser details for the individual who conducted the outreach attempt, as reported by the vendor.  Optional object containing identifier and identifier type.</value>
+        /// <value>Array of canvasser details for the individual who conducted the outreach attempt, as reported by the vendor. Optional object containing identifier and identifier type.</value>
         [DataMember(Name = "canvasser", EmitDefaultValue = true)]
         public List<CanvasserDetails> Canvasser { get; set; }
 
         /// <summary>
-        /// Canonical name of the vendor or tool used to facilitate the outreach attempt.  This field reflects the platform through which the contact was made, not necessarily where the data was ingested from.
+        /// Canonical name of the vendor or tool used to facilitate the outreach attempt. This field reflects the platform through which the contact was made, not necessarily where the data was ingested from.
         /// </summary>
-        /// <value>Canonical name of the vendor or tool used to facilitate the outreach attempt.  This field reflects the platform through which the contact was made, not necessarily where the data was ingested from.</value>
+        /// <value>Canonical name of the vendor or tool used to facilitate the outreach attempt. This field reflects the platform through which the contact was made, not necessarily where the data was ingested from.</value>
         [DataMember(Name = "vendorSource", IsRequired = true, EmitDefaultValue = true)]
         public string VendorSource { get; set; }
 
         /// <summary>
-        /// Optional array of objects that provide additional context around the results of an interaction, such as activist codes or survey responses.  If the type is recognized as an Activist Code Outcome (type &#x3D; \&quot;activist_code\&quot;),  Communication Consent Outcome (type &#x3D; \&quot;communication_consent\&quot;), Survey Response Outcome  (type &#x3D; \&quot;survey_response\&quot;), or Event Signup (type &#x3D; \&quot;event_signup\&quot;) it will be deserialized to that type.  If the type is unrecognized, it will be deserialized to an unvalidated, loosely typed object for flexibility.
+        /// Optional array of objects that provide additional context around the results of an interaction, such as activist codes or survey responses. If the type is recognized as an Activist Code Outcome (type &#x3D; \&quot;activist_code\&quot;), Communication Consent Outcome (type &#x3D; \&quot;communication_consent\&quot;), Survey Response Outcome (type &#x3D; \&quot;survey_response\&quot;), or Event Signup (type &#x3D; \&quot;event_signup\&quot;) it will be deserialized to that type. If the type is unrecognized, it will be deserialized to an unvalidated, loosely typed object for flexibility. Type validation for some fields may be narrower based on destination; for example, survey response &#x60;questionId&#x60; and &#x60;responseId&#x60; must be integers when sent to VAN or DDx Exchange. See [VAN Canvass Responses as a Destination](/docs/detailed-guide-integrating-with-van-canvass-response-endpoint) and [DDx Exchange as a Destination](/docs/tech-partners-detailed-guide-integrating-with-ddx-exchange).
         /// </summary>
-        /// <value>Optional array of objects that provide additional context around the results of an interaction, such as activist codes or survey responses.  If the type is recognized as an Activist Code Outcome (type &#x3D; \&quot;activist_code\&quot;),  Communication Consent Outcome (type &#x3D; \&quot;communication_consent\&quot;), Survey Response Outcome  (type &#x3D; \&quot;survey_response\&quot;), or Event Signup (type &#x3D; \&quot;event_signup\&quot;) it will be deserialized to that type.  If the type is unrecognized, it will be deserialized to an unvalidated, loosely typed object for flexibility.</value>
+        /// <value>Optional array of objects that provide additional context around the results of an interaction, such as activist codes or survey responses. If the type is recognized as an Activist Code Outcome (type &#x3D; \&quot;activist_code\&quot;), Communication Consent Outcome (type &#x3D; \&quot;communication_consent\&quot;), Survey Response Outcome (type &#x3D; \&quot;survey_response\&quot;), or Event Signup (type &#x3D; \&quot;event_signup\&quot;) it will be deserialized to that type. If the type is unrecognized, it will be deserialized to an unvalidated, loosely typed object for flexibility. Type validation for some fields may be narrower based on destination; for example, survey response &#x60;questionId&#x60; and &#x60;responseId&#x60; must be integers when sent to VAN or DDx Exchange. See [VAN Canvass Responses as a Destination](/docs/detailed-guide-integrating-with-van-canvass-response-endpoint) and [DDx Exchange as a Destination](/docs/tech-partners-detailed-guide-integrating-with-ddx-exchange).</value>
         [DataMember(Name = "outcomesDetailed", EmitDefaultValue = true)]
         public List<InteractionDtoOutcomesDetailedInner> OutcomesDetailed { get; set; }
 
         /// <summary>
-        /// Unique identifier for interactions that took place during the same conversation or set of conversations.  Used to group related interactions together. Maximum length of 100 characters.
+        /// Unique identifier for interactions that took place during the same conversation or set of conversations. Used to group related interactions together. Maximum length of 100 characters.
         /// </summary>
-        /// <value>Unique identifier for interactions that took place during the same conversation or set of conversations.  Used to group related interactions together. Maximum length of 100 characters.</value>
+        /// <value>Unique identifier for interactions that took place during the same conversation or set of conversations. Used to group related interactions together. Maximum length of 100 characters.</value>
         [DataMember(Name = "threadId", EmitDefaultValue = true)]
         public string ThreadId { get; set; }
 
         /// <summary>
-        /// Additional metadata in JSON format related to the interaction.  Must be valid JSON when provided. Can contain arbitrary structured data relevant to the interaction.
+        /// Additional metadata in JSON format related to the interaction. Must be valid JSON when provided. Can contain arbitrary structured data relevant to the interaction.
         /// </summary>
-        /// <value>Additional metadata in JSON format related to the interaction.  Must be valid JSON when provided. Can contain arbitrary structured data relevant to the interaction.</value>
+        /// <value>Additional metadata in JSON format related to the interaction. Must be valid JSON when provided. Can contain arbitrary structured data relevant to the interaction.</value>
         [DataMember(Name = "jsonMetadata", EmitDefaultValue = true)]
         public string JsonMetadata { get; set; }
 
@@ -193,9 +193,9 @@ namespace Ddx.InteractionsApi.Model
         public InteractionVanFieldsDto VanFields { get; set; }
 
         /// <summary>
-        /// Optional array of initiatives associated with the interaction, such as campaign IDs.  Each initiative can contain a type and an identifier.
+        /// Optional array of initiatives associated with the interaction, such as campaign IDs. Each initiative can contain a type and an identifier.
         /// </summary>
-        /// <value>Optional array of initiatives associated with the interaction, such as campaign IDs.  Each initiative can contain a type and an identifier.</value>
+        /// <value>Optional array of initiatives associated with the interaction, such as campaign IDs. Each initiative can contain a type and an identifier.</value>
         [DataMember(Name = "initiative", EmitDefaultValue = true)]
         public List<InitiativeDto> Initiative { get; set; }
 

@@ -573,7 +573,7 @@ func (r ApiVversionInteractionsTransactionsGetRequest) StartDate(startDate time.
 	return r
 }
 
-// End of date range to show transactions for (inclusive). Defaults to current date/time if not provided. Must be provided in UTC if specified,              and be within 30 days of startDate.
+// End of date range to show transactions for (inclusive). Defaults to current date/time if not provided. Must be provided in UTC if specified,             and be within 30 days of startDate.
 func (r ApiVversionInteractionsTransactionsGetRequest) EndDate(endDate time.Time) ApiVversionInteractionsTransactionsGetRequest {
 	r.endDate = &endDate
 	return r

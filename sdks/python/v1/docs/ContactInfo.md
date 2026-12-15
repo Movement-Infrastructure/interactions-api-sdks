@@ -1,6 +1,6 @@
 # ContactInfo
 
-Represents contact information for a person being interacted with, including email, phone, or address.  Can be used to match a person if an Id is not known
+Represents contact information for a person being interacted with, including email, phone, or address. Can be used to match a person if an Id is not known
 
 ## Properties
 

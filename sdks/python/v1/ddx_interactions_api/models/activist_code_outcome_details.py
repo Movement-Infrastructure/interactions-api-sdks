@@ -28,7 +28,7 @@ class ActivistCodeOutcomeDetails(BaseModel):
     """
     Represents an activist code (e.g. affiliation, activity, or interest) acquired during an interaction.
     """ # noqa: E501
-    operation: Optional[StrictStr] = Field(default=None, description="Describes whether this outcome detail is being created, deleted, or updated. Which operations are accepted varies by outcome type. Defaults to create.")
+    operation: Optional[StrictStr] = Field(default=None, description="Describes whether this outcome detail is being created, deleted, or updated. Defaults to create.")
     type: Optional[StrictStr] = Field(default=None, description="This field categorizes the type of detailed outcome information being provided.")
     value: ActivistCode
     __properties: ClassVar[List[str]] = ["operation", "type", "value"]

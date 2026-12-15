@@ -14,15 +14,15 @@ require 'date'
 require 'time'
 
 module DdxInteractionsApi
-  # Represents a generic Channel Details object;  does not have any validation rules or JSON format limitations except where noted below.
+  # Represents a generic Channel Details object; does not have any validation rules or JSON format limitations except where noted below.
   class DynamicChannelDetails
     # Optional; unique identifier for any known id for the channel `type`
     attr_accessor :id
 
-    # Type of the channel specified in 'value'. Required when Channel is provided.                Recognized types:  - \"phone_number\": Indicates `value` is a phone number; `value` must be in E.164 format (e.g., +14155552671).  - \"email\": Indicates `value` is an email address.  - [any other identifier]: Any type not listed above. `value` can be a string, an int or an arbitrary object.
+    # Type of the channel specified in 'value'. Required when Channel is provided.              Recognized types: - \"phone_number\": Indicates `value` is a phone number; `value` must be in E.164 format (e.g., +14155552671). - \"email\": Indicates `value` is an email address. - [any other identifier]: Any type not listed above. `value` can be a string, an int or an arbitrary object.
     attr_accessor :type
 
-    #  The actual channel used during the outreach attempt. This field can be provided as a string or int though only the object form is shown here.   Examples: +14155552671, name@org.org, @handle.   Required when Channel is provided.
+    #  The actual channel used during the outreach attempt. This field can be provided as a string or int though only the object form is shown here.  Examples: +14155552671, name@org.org, @handle.  Required when Channel is provided.
     attr_accessor :value
 
     # Attribute mapping from ruby-style variable name to JSON key.

@@ -67,7 +67,7 @@ class InteractionsApi:
     ) -> ExchangeInteractionStatusDtoCursorPaginatedResponseDto:
         """Get Exchange pipeline statuses by correlation or interaction ID
 
-        Returns Exchange pipeline statuses filtered by either correlationId or interactionId.  Supports cursor-based pagination.
+        Returns Exchange pipeline statuses filtered by either correlationId or interactionId. Supports cursor-based pagination.
 
         :param version: (required)
         :type version: str
@@ -151,7 +151,7 @@ class InteractionsApi:
     ) -> ApiResponse[ExchangeInteractionStatusDtoCursorPaginatedResponseDto]:
         """Get Exchange pipeline statuses by correlation or interaction ID
 
-        Returns Exchange pipeline statuses filtered by either correlationId or interactionId.  Supports cursor-based pagination.
+        Returns Exchange pipeline statuses filtered by either correlationId or interactionId. Supports cursor-based pagination.
 
         :param version: (required)
         :type version: str
@@ -235,7 +235,7 @@ class InteractionsApi:
     ) -> RESTResponseType:
         """Get Exchange pipeline statuses by correlation or interaction ID
 
-        Returns Exchange pipeline statuses filtered by either correlationId or interactionId.  Supports cursor-based pagination.
+        Returns Exchange pipeline statuses filtered by either correlationId or interactionId. Supports cursor-based pagination.
 
         :param version: (required)
         :type version: str
@@ -401,7 +401,7 @@ class InteractionsApi:
     ) -> ExchangeInteractionStatusDtoCursorPaginatedResponseDto:
         """Get Exchange pipeline statuses by date range
 
-        Returns Exchange pipeline statuses for interactions published within the specified date range.  Supports cursor-based pagination. Maximum date range is 30 days.
+        Returns Exchange pipeline statuses for interactions published within the specified date range. Supports cursor-based pagination. Maximum date range is 30 days.
 
         :param version: (required)
         :type version: str
@@ -485,7 +485,7 @@ class InteractionsApi:
     ) -> ApiResponse[ExchangeInteractionStatusDtoCursorPaginatedResponseDto]:
         """Get Exchange pipeline statuses by date range
 
-        Returns Exchange pipeline statuses for interactions published within the specified date range.  Supports cursor-based pagination. Maximum date range is 30 days.
+        Returns Exchange pipeline statuses for interactions published within the specified date range. Supports cursor-based pagination. Maximum date range is 30 days.
 
         :param version: (required)
         :type version: str
@@ -569,7 +569,7 @@ class InteractionsApi:
     ) -> RESTResponseType:
         """Get Exchange pipeline statuses by date range
 
-        Returns Exchange pipeline statuses for interactions published within the specified date range.  Supports cursor-based pagination. Maximum date range is 30 days.
+        Returns Exchange pipeline statuses for interactions published within the specified date range. Supports cursor-based pagination. Maximum date range is 30 days.
 
         :param version: (required)
         :type version: str
@@ -1045,7 +1045,7 @@ class InteractionsApi:
     ) -> InteractionsBatchResultDto:
         """Post interactions data
 
-        This endpoint is used to post interactions data to the Interactions API that will be published to Pub/Sub.  A maximum of 100 interactions can be submitted per request.
+        This endpoint is used to post interactions data to the Interactions API that will be published to Pub/Sub. A maximum of 100 interactions can be submitted per request.
 
         :param version: (required)
         :type version: str
@@ -1118,7 +1118,7 @@ class InteractionsApi:
     ) -> ApiResponse[InteractionsBatchResultDto]:
         """Post interactions data
 
-        This endpoint is used to post interactions data to the Interactions API that will be published to Pub/Sub.  A maximum of 100 interactions can be submitted per request.
+        This endpoint is used to post interactions data to the Interactions API that will be published to Pub/Sub. A maximum of 100 interactions can be submitted per request.
 
         :param version: (required)
         :type version: str
@@ -1191,7 +1191,7 @@ class InteractionsApi:
     ) -> RESTResponseType:
         """Post interactions data
 
-        This endpoint is used to post interactions data to the Interactions API that will be published to Pub/Sub.  A maximum of 100 interactions can be submitted per request.
+        This endpoint is used to post interactions data to the Interactions API that will be published to Pub/Sub. A maximum of 100 interactions can be submitted per request.
 
         :param version: (required)
         :type version: str
@@ -1329,7 +1329,7 @@ class InteractionsApi:
         self,
         version: StrictStr,
         start_date: Annotated[Optional[datetime], Field(description="Beginning of date range to show transactions for (inclusive). Must be provided in UTC, and be within 30 days of endDate.")] = None,
-        end_date: Annotated[Optional[datetime], Field(description="End of date range to show transactions for (inclusive). Defaults to current date/time if not provided. Must be provided in UTC if specified,              and be within 30 days of startDate.")] = None,
+        end_date: Annotated[Optional[datetime], Field(description="End of date range to show transactions for (inclusive). Defaults to current date/time if not provided. Must be provided in UTC if specified,             and be within 30 days of startDate.")] = None,
         show_only_failed_transactions: Annotated[Optional[StrictBool], Field(description="When true, will return only transactions with Failed, Invalid, or Duplicate status. True by default.")] = None,
         _request_timeout: Union[
             None,
@@ -1352,7 +1352,7 @@ class InteractionsApi:
         :type version: str
         :param start_date: Beginning of date range to show transactions for (inclusive). Must be provided in UTC, and be within 30 days of endDate.
         :type start_date: datetime
-        :param end_date: End of date range to show transactions for (inclusive). Defaults to current date/time if not provided. Must be provided in UTC if specified,              and be within 30 days of startDate.
+        :param end_date: End of date range to show transactions for (inclusive). Defaults to current date/time if not provided. Must be provided in UTC if specified,             and be within 30 days of startDate.
         :type end_date: datetime
         :param show_only_failed_transactions: When true, will return only transactions with Failed, Invalid, or Duplicate status. True by default.
         :type show_only_failed_transactions: bool
@@ -1408,7 +1408,7 @@ class InteractionsApi:
         self,
         version: StrictStr,
         start_date: Annotated[Optional[datetime], Field(description="Beginning of date range to show transactions for (inclusive). Must be provided in UTC, and be within 30 days of endDate.")] = None,
-        end_date: Annotated[Optional[datetime], Field(description="End of date range to show transactions for (inclusive). Defaults to current date/time if not provided. Must be provided in UTC if specified,              and be within 30 days of startDate.")] = None,
+        end_date: Annotated[Optional[datetime], Field(description="End of date range to show transactions for (inclusive). Defaults to current date/time if not provided. Must be provided in UTC if specified,             and be within 30 days of startDate.")] = None,
         show_only_failed_transactions: Annotated[Optional[StrictBool], Field(description="When true, will return only transactions with Failed, Invalid, or Duplicate status. True by default.")] = None,
         _request_timeout: Union[
             None,
@@ -1431,7 +1431,7 @@ class InteractionsApi:
         :type version: str
         :param start_date: Beginning of date range to show transactions for (inclusive). Must be provided in UTC, and be within 30 days of endDate.
         :type start_date: datetime
-        :param end_date: End of date range to show transactions for (inclusive). Defaults to current date/time if not provided. Must be provided in UTC if specified,              and be within 30 days of startDate.
+        :param end_date: End of date range to show transactions for (inclusive). Defaults to current date/time if not provided. Must be provided in UTC if specified,             and be within 30 days of startDate.
         :type end_date: datetime
         :param show_only_failed_transactions: When true, will return only transactions with Failed, Invalid, or Duplicate status. True by default.
         :type show_only_failed_transactions: bool
@@ -1487,7 +1487,7 @@ class InteractionsApi:
         self,
         version: StrictStr,
         start_date: Annotated[Optional[datetime], Field(description="Beginning of date range to show transactions for (inclusive). Must be provided in UTC, and be within 30 days of endDate.")] = None,
-        end_date: Annotated[Optional[datetime], Field(description="End of date range to show transactions for (inclusive). Defaults to current date/time if not provided. Must be provided in UTC if specified,              and be within 30 days of startDate.")] = None,
+        end_date: Annotated[Optional[datetime], Field(description="End of date range to show transactions for (inclusive). Defaults to current date/time if not provided. Must be provided in UTC if specified,             and be within 30 days of startDate.")] = None,
         show_only_failed_transactions: Annotated[Optional[StrictBool], Field(description="When true, will return only transactions with Failed, Invalid, or Duplicate status. True by default.")] = None,
         _request_timeout: Union[
             None,
@@ -1510,7 +1510,7 @@ class InteractionsApi:
         :type version: str
         :param start_date: Beginning of date range to show transactions for (inclusive). Must be provided in UTC, and be within 30 days of endDate.
         :type start_date: datetime
-        :param end_date: End of date range to show transactions for (inclusive). Defaults to current date/time if not provided. Must be provided in UTC if specified,              and be within 30 days of startDate.
+        :param end_date: End of date range to show transactions for (inclusive). Defaults to current date/time if not provided. Must be provided in UTC if specified,             and be within 30 days of startDate.
         :type end_date: datetime
         :param show_only_failed_transactions: When true, will return only transactions with Failed, Invalid, or Duplicate status. True by default.
         :type show_only_failed_transactions: bool

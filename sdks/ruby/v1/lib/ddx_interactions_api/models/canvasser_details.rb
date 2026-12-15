@@ -16,10 +16,10 @@ require 'time'
 module DdxInteractionsApi
   # Represents canvasser details for the individual who conducted the outreach attempt.
   class CanvasserDetails
-    # Type of the canvasser identifier specified in 'id'.  Required when Canvasser is provided.
+    # Type of the canvasser identifier specified in 'id'. Required when Canvasser is provided.
     attr_accessor :type
 
-    # The actual canvasser identifier used during the outreach attempt.  Examples: user ID, employee number, volunteer ID, etc.  Required when Canvasser is provided.
+    # The actual canvasser identifier used during the outreach attempt. Examples: user ID, employee number, volunteer ID, etc. Required when Canvasser is provided.
     attr_accessor :id
 
     # Attribute mapping from ruby-style variable name to JSON key.

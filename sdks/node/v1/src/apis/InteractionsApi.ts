@@ -74,7 +74,7 @@ export interface VversionInteractionsTransactionsGetRequest {
 export class InteractionsApi extends runtime.BaseAPI {
 
     /**
-     * Returns Exchange pipeline statuses filtered by either correlationId or interactionId.  Supports cursor-based pagination.
+     * Returns Exchange pipeline statuses filtered by either correlationId or interactionId. Supports cursor-based pagination.
      * Get Exchange pipeline statuses by correlation or interaction ID
      */
     async vversionInteractionsExchangeStatusGetRaw(requestParameters: VversionInteractionsExchangeStatusGetRequest, initOverrides?: RequestInit | runtime.InitOverrideFunction): Promise<runtime.ApiResponse<ExchangeInteractionStatusDtoCursorPaginatedResponseDto>> {
@@ -119,7 +119,7 @@ export class InteractionsApi extends runtime.BaseAPI {
     }
 
     /**
-     * Returns Exchange pipeline statuses filtered by either correlationId or interactionId.  Supports cursor-based pagination.
+     * Returns Exchange pipeline statuses filtered by either correlationId or interactionId. Supports cursor-based pagination.
      * Get Exchange pipeline statuses by correlation or interaction ID
      */
     async vversionInteractionsExchangeStatusGet(requestParameters: VversionInteractionsExchangeStatusGetRequest, initOverrides?: RequestInit | runtime.InitOverrideFunction): Promise<ExchangeInteractionStatusDtoCursorPaginatedResponseDto> {
@@ -128,7 +128,7 @@ export class InteractionsApi extends runtime.BaseAPI {
     }
 
     /**
-     * Returns Exchange pipeline statuses for interactions published within the specified date range.  Supports cursor-based pagination. Maximum date range is 30 days.
+     * Returns Exchange pipeline statuses for interactions published within the specified date range. Supports cursor-based pagination. Maximum date range is 30 days.
      * Get Exchange pipeline statuses by date range
      */
     async vversionInteractionsExchangeStatusRangeGetRaw(requestParameters: VversionInteractionsExchangeStatusRangeGetRequest, initOverrides?: RequestInit | runtime.InitOverrideFunction): Promise<runtime.ApiResponse<ExchangeInteractionStatusDtoCursorPaginatedResponseDto>> {
@@ -173,7 +173,7 @@ export class InteractionsApi extends runtime.BaseAPI {
     }
 
     /**
-     * Returns Exchange pipeline statuses for interactions published within the specified date range.  Supports cursor-based pagination. Maximum date range is 30 days.
+     * Returns Exchange pipeline statuses for interactions published within the specified date range. Supports cursor-based pagination. Maximum date range is 30 days.
      * Get Exchange pipeline statuses by date range
      */
     async vversionInteractionsExchangeStatusRangeGet(requestParameters: VversionInteractionsExchangeStatusRangeGetRequest, initOverrides?: RequestInit | runtime.InitOverrideFunction): Promise<ExchangeInteractionStatusDtoCursorPaginatedResponseDto> {
@@ -231,7 +231,7 @@ export class InteractionsApi extends runtime.BaseAPI {
     }
 
     /**
-     * This endpoint is used to post interactions data to the Interactions API that will be published to Pub/Sub.  A maximum of 100 interactions can be submitted per request.
+     * This endpoint is used to post interactions data to the Interactions API that will be published to Pub/Sub. A maximum of 100 interactions can be submitted per request.
      * Post interactions data
      */
     async vversionInteractionsPostRaw(requestParameters: VversionInteractionsPostRequest, initOverrides?: RequestInit | runtime.InitOverrideFunction): Promise<runtime.ApiResponse<InteractionsBatchResultDto>> {
@@ -263,7 +263,7 @@ export class InteractionsApi extends runtime.BaseAPI {
     }
 
     /**
-     * This endpoint is used to post interactions data to the Interactions API that will be published to Pub/Sub.  A maximum of 100 interactions can be submitted per request.
+     * This endpoint is used to post interactions data to the Interactions API that will be published to Pub/Sub. A maximum of 100 interactions can be submitted per request.
      * Post interactions data
      */
     async vversionInteractionsPost(requestParameters: VversionInteractionsPostRequest, initOverrides?: RequestInit | runtime.InitOverrideFunction): Promise<InteractionsBatchResultDto> {

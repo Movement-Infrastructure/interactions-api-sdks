@@ -28,7 +28,7 @@ import {
  */
 export interface CommunicationConsentOutcomeDetails {
     /**
-     * Describes whether this outcome detail is being created, deleted, or updated. Which operations are accepted varies by outcome type. Defaults to create.
+     * Describes whether this outcome detail is being created, deleted, or updated. Defaults to create.
      * @type {string}
      * @memberof CommunicationConsentOutcomeDetails
      */

@@ -38,7 +38,7 @@ class ContactMethod(str, Enum):
     DIALER_CALL = 'dialer_call'
     PHONE_CALL = 'phone_call'
     DOOR_KNOCK = 'door_knock'
-    EVENT = 'Event'
+    EVENT = 'event'
     HOT_SPOT = 'hot_spot'
     ONE_ON_ONE = 'one_on_one'
     WEB_INTERACTION = 'web_interaction'

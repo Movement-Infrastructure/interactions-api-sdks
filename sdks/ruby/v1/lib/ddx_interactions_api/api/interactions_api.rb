@@ -20,7 +20,7 @@ module DdxInteractionsApi
       @api_client = api_client
     end
     # Get Exchange pipeline statuses by correlation or interaction ID
-    # Returns Exchange pipeline statuses filtered by either correlationId or interactionId.  Supports cursor-based pagination.
+    # Returns Exchange pipeline statuses filtered by either correlationId or interactionId. Supports cursor-based pagination.
     # @param version [String] 
     # @param [Hash] opts the optional parameters
     # @option opts [String] :correlation_id The correlation ID returned from the initial publish response.
@@ -34,7 +34,7 @@ module DdxInteractionsApi
     end
 
     # Get Exchange pipeline statuses by correlation or interaction ID
-    # Returns Exchange pipeline statuses filtered by either correlationId or interactionId.  Supports cursor-based pagination.
+    # Returns Exchange pipeline statuses filtered by either correlationId or interactionId. Supports cursor-based pagination.
     # @param version [String] 
     # @param [Hash] opts the optional parameters
     # @option opts [String] :correlation_id The correlation ID returned from the initial publish response.
@@ -95,7 +95,7 @@ module DdxInteractionsApi
     end
 
     # Get Exchange pipeline statuses by date range
-    # Returns Exchange pipeline statuses for interactions published within the specified date range.  Supports cursor-based pagination. Maximum date range is 30 days.
+    # Returns Exchange pipeline statuses for interactions published within the specified date range. Supports cursor-based pagination. Maximum date range is 30 days.
     # @param version [String] 
     # @param [Hash] opts the optional parameters
     # @option opts [Time] :start_date Beginning of date range (inclusive, UTC).
@@ -109,7 +109,7 @@ module DdxInteractionsApi
     end
 
     # Get Exchange pipeline statuses by date range
-    # Returns Exchange pipeline statuses for interactions published within the specified date range.  Supports cursor-based pagination. Maximum date range is 30 days.
+    # Returns Exchange pipeline statuses for interactions published within the specified date range. Supports cursor-based pagination. Maximum date range is 30 days.
     # @param version [String] 
     # @param [Hash] opts the optional parameters
     # @option opts [Time] :start_date Beginning of date range (inclusive, UTC).
@@ -242,7 +242,7 @@ module DdxInteractionsApi
     end
 
     # Post interactions data
-    # This endpoint is used to post interactions data to the Interactions API that will be published to Pub/Sub.  A maximum of 100 interactions can be submitted per request.
+    # This endpoint is used to post interactions data to the Interactions API that will be published to Pub/Sub. A maximum of 100 interactions can be submitted per request.
     # @param version [String] 
     # @param [Hash] opts the optional parameters
     # @option opts [InteractionsDto] :interactions_dto 
@@ -253,7 +253,7 @@ module DdxInteractionsApi
     end
 
     # Post interactions data
-    # This endpoint is used to post interactions data to the Interactions API that will be published to Pub/Sub.  A maximum of 100 interactions can be submitted per request.
+    # This endpoint is used to post interactions data to the Interactions API that will be published to Pub/Sub. A maximum of 100 interactions can be submitted per request.
     # @param version [String] 
     # @param [Hash] opts the optional parameters
     # @option opts [InteractionsDto] :interactions_dto 
@@ -316,7 +316,7 @@ module DdxInteractionsApi
     # @param version [String] 
     # @param [Hash] opts the optional parameters
     # @option opts [Time] :start_date Beginning of date range to show transactions for (inclusive). Must be provided in UTC, and be within 30 days of endDate.
-    # @option opts [Time] :end_date End of date range to show transactions for (inclusive). Defaults to current date/time if not provided. Must be provided in UTC if specified,              and be within 30 days of startDate.
+    # @option opts [Time] :end_date End of date range to show transactions for (inclusive). Defaults to current date/time if not provided. Must be provided in UTC if specified,             and be within 30 days of startDate.
     # @option opts [Boolean] :show_only_failed_transactions When true, will return only transactions with Failed, Invalid, or Duplicate status. True by default. (default to true)
     # @return [InteractionsExternalApiTransactionDtoGetResponseDto]
     def vversion_interactions_transactions_get(version, opts = {})
@@ -329,7 +329,7 @@ module DdxInteractionsApi
     # @param version [String] 
     # @param [Hash] opts the optional parameters
     # @option opts [Time] :start_date Beginning of date range to show transactions for (inclusive). Must be provided in UTC, and be within 30 days of endDate.
-    # @option opts [Time] :end_date End of date range to show transactions for (inclusive). Defaults to current date/time if not provided. Must be provided in UTC if specified,              and be within 30 days of startDate.
+    # @option opts [Time] :end_date End of date range to show transactions for (inclusive). Defaults to current date/time if not provided. Must be provided in UTC if specified,             and be within 30 days of startDate.
     # @option opts [Boolean] :show_only_failed_transactions When true, will return only transactions with Failed, Invalid, or Duplicate status. True by default. (default to true)
     # @return [Array<(InteractionsExternalApiTransactionDtoGetResponseDto, Integer, Hash)>] InteractionsExternalApiTransactionDtoGetResponseDto data, response status code and response headers
     def vversion_interactions_transactions_get_with_http_info(version, opts = {})

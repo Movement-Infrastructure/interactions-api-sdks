@@ -16,47 +16,47 @@ require 'time'
 module DdxInteractionsApi
   # Represents a single interaction record containing voter outreach attempt data.
   class InteractionDto
-    # Optional ID used to identify a specific interaction.  This ID should only be provided in the initial request when re-sending data, and must use DDx-provided  interactionId value. If an existing ID is not provided to mark the interaction as a retry, Interactions API  will populate this ID field and include it in the response for future use if the interaction needs to be re-sent.
+    # Optional ID used to identify a specific interaction. This ID should only be provided in the initial request when re-sending data, and must use DDx-provided interactionId value. If an existing ID is not provided to mark the interaction as a retry, Interactions API will populate this ID field and include it in the response for future use if the interaction needs to be re-sent.
     attr_accessor :interaction_id
 
-    # Optional array of person identifiers representing all IDs from any vendor system for the person interacted with. Each identifier can  contain an ID and type of ID indicating source system. If contact information for a person involved in the interaction is not provided, at least one ID is required.   A maximum of 100 IDs are allowed per interaction.  An ID of type 'VAN' must be present if VAN is included as a destination, even if contact information is provided. Each person identifier type can appear at most once  in the array (i.e. no duplicate types are allowed).
+    # Optional array of person identifiers representing all IDs from any vendor system for the person interacted with. Each identifier can contain an ID and type of ID indicating source system. If contact information for a person involved in the interaction is not provided, at least one ID is required.  A maximum of 100 IDs are allowed per interaction. An ID of type 'VAN' must be present if VAN is included as a destination, even if contact information is provided. Each person identifier type can appear at most once in the array (i.e. no duplicate types are allowed).
     attr_accessor :person
 
     attr_accessor :contact_info
 
     attr_accessor :channel
 
-    # 2-character US state postal abbreviation (e.g., AL, WY).  Use \"NA\" when the state is unknown.  Must be a valid uppercase state code.
+    # 2-character US state postal abbreviation (e.g., AL, WY). Use \"NA\" when the state is unknown. Must be a valid uppercase state code.
     attr_accessor :state_code
 
-    # The date and time when the outreach attempt occurred, as reported by the vendor  and normalized to Coordinated Universal Time (UTC).
+    # The date and time when the outreach attempt occurred, as reported by the vendor and normalized to Coordinated Universal Time (UTC).
     attr_accessor :attempt_date_time
 
     attr_accessor :method
 
-    # Array of entities (campaign, state party, etc.) that conducted or logged the outreach attempt.  Committee objects consist of a type and an identifier, and at least one committee must be provided.
+    # Array of entities (campaign, state party, etc.) that conducted or logged the outreach attempt. Committee objects consist of a type and an identifier, and at least one committee must be provided.
     attr_accessor :committee
 
-    # Array of canvasser details for the individual who conducted the outreach attempt, as reported by the vendor.  Optional object containing identifier and identifier type.
+    # Array of canvasser details for the individual who conducted the outreach attempt, as reported by the vendor. Optional object containing identifier and identifier type.
     attr_accessor :canvasser
 
-    # Canonical name of the vendor or tool used to facilitate the outreach attempt.  This field reflects the platform through which the contact was made, not necessarily where the data was ingested from.
+    # Canonical name of the vendor or tool used to facilitate the outreach attempt. This field reflects the platform through which the contact was made, not necessarily where the data was ingested from.
     attr_accessor :vendor_source
 
     attr_accessor :outcome
 
-    # Optional array of objects that provide additional context around the results of an interaction, such as activist codes or survey responses.  If the type is recognized as an Activist Code Outcome (type = \"activist_code\"),  Communication Consent Outcome (type = \"communication_consent\"), Survey Response Outcome  (type = \"survey_response\"), or Event Signup (type = \"event_signup\") it will be deserialized to that type.  If the type is unrecognized, it will be deserialized to an unvalidated, loosely typed object for flexibility.
+    # Optional array of objects that provide additional context around the results of an interaction, such as activist codes or survey responses. If the type is recognized as an Activist Code Outcome (type = \"activist_code\"), Communication Consent Outcome (type = \"communication_consent\"), Survey Response Outcome (type = \"survey_response\"), or Event Signup (type = \"event_signup\") it will be deserialized to that type. If the type is unrecognized, it will be deserialized to an unvalidated, loosely typed object for flexibility. Type validation for some fields may be narrower based on destination; for example, survey response `questionId` and `responseId` must be integers when sent to VAN or DDx Exchange. See [VAN Canvass Responses as a Destination](/docs/detailed-guide-integrating-with-van-canvass-response-endpoint) and [DDx Exchange as a Destination](/docs/tech-partners-detailed-guide-integrating-with-ddx-exchange).
     attr_accessor :outcomes_detailed
 
-    # Unique identifier for interactions that took place during the same conversation or set of conversations.  Used to group related interactions together. Maximum length of 100 characters.
+    # Unique identifier for interactions that took place during the same conversation or set of conversations. Used to group related interactions together. Maximum length of 100 characters.
     attr_accessor :thread_id
 
-    # Additional metadata in JSON format related to the interaction.  Must be valid JSON when provided. Can contain arbitrary structured data relevant to the interaction.
+    # Additional metadata in JSON format related to the interaction. Must be valid JSON when provided. Can contain arbitrary structured data relevant to the interaction.
     attr_accessor :json_metadata
 
     attr_accessor :van_fields
 
-    # Optional array of initiatives associated with the interaction, such as campaign IDs.  Each initiative can contain a type and an identifier.
+    # Optional array of initiatives associated with the interaction, such as campaign IDs. Each initiative can contain a type and an identifier.
     attr_accessor :initiative
 
     class EnumAttributeValidator

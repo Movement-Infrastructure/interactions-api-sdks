@@ -18,13 +18,13 @@ import (
 // checks if the DynamicChannelDetails type satisfies the MappedNullable interface at compile time
 var _ MappedNullable = &DynamicChannelDetails{}
 
-// DynamicChannelDetails Represents a generic Channel Details object;  does not have any validation rules or JSON format limitations except where noted below.
+// DynamicChannelDetails Represents a generic Channel Details object; does not have any validation rules or JSON format limitations except where noted below.
 type DynamicChannelDetails struct {
 	// Optional; unique identifier for any known id for the channel `type`
 	Id NullableString `json:"id,omitempty"`
-	// Type of the channel specified in 'value'. Required when Channel is provided.                Recognized types:  - \"phone_number\": Indicates `value` is a phone number; `value` must be in E.164 format (e.g., +14155552671).  - \"email\": Indicates `value` is an email address.  - [any other identifier]: Any type not listed above. `value` can be a string, an int or an arbitrary object.
+	// Type of the channel specified in 'value'. Required when Channel is provided.              Recognized types: - \"phone_number\": Indicates `value` is a phone number; `value` must be in E.164 format (e.g., +14155552671). - \"email\": Indicates `value` is an email address. - [any other identifier]: Any type not listed above. `value` can be a string, an int or an arbitrary object.
 	Type *string `json:"type,omitempty"`
-	//  The actual channel used during the outreach attempt. This field can be provided as a string or int though only the object form is shown here.   Examples: +14155552671, name@org.org, @handle.   Required when Channel is provided.
+	//  The actual channel used during the outreach attempt. This field can be provided as a string or int though only the object form is shown here.  Examples: +14155552671, name@org.org, @handle.  Required when Channel is provided.
 	Value interface{} `json:"value,omitempty"`
 }
 

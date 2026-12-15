@@ -25,10 +25,10 @@ from typing_extensions import Self
 
 class InteractionVanFieldsDto(BaseModel):
     """
-    VAN-specific data for an interaction. Must be provided if if the Interactions API Key used on the request  is configured with VAN as a destination.
+    VAN-specific data for an interaction. Must be provided if if the Interactions API Key used on the request is configured with VAN as a destination.
     """ # noqa: E501
-    contact_type_id: Optional[StrictStr] = Field(default=None, description="VAN contact type ID. Must match a Contact Type accessible to the destination VAN committee.  See https://docs.ngpvan.com/reference/canvassresponsescontacttypes for details on retrieving accessible contact types.", alias="contactTypeId")
-    result_code_id: Optional[StrictStr] = Field(default=None, description="VAN contact attempt result code, representing the result of that contact attempt. Result code availibility varies based on  contact type, so this value must represent a code that is available to the Contact Type ID specified above.  See https://docs.ngpvan.com/reference/canvassresponsesresultcodes to view Result Codes accessible to the destination VAN committee.", alias="resultCodeId")
+    contact_type_id: Optional[StrictStr] = Field(default=None, description="VAN contact type ID. Must match a Contact Type accessible to the destination VAN committee. See https://docs.ngpvan.com/reference/canvassresponsescontacttypes for details on retrieving accessible contact types.", alias="contactTypeId")
+    result_code_id: Optional[StrictStr] = Field(default=None, description="VAN contact attempt result code, representing the result of that contact attempt. Result code availibility varies based on contact type, so this value must represent a code that is available to the Contact Type ID specified above. See https://docs.ngpvan.com/reference/canvassresponsesresultcodes to view Result Codes accessible to the destination VAN committee.", alias="resultCodeId")
     __properties: ClassVar[List[str]] = ["contactTypeId", "resultCodeId"]
 
     model_config = ConfigDict(

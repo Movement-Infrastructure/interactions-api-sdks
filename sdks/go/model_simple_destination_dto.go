@@ -26,7 +26,7 @@ type SimpleDestinationDto struct {
 	Id int32 `json:"id"`
 	// Display name for the destination
 	Name NullableString `json:"name,omitempty"`
-	// Indicator of whether the destination integrates with NGP VAN  and requires an associated VAN External API Key
+	// Indicator of whether the destination integrates with NGP VAN and requires an associated VAN External API Key
 	IsVanDestination *bool `json:"isVanDestination,omitempty"`
 }
 
