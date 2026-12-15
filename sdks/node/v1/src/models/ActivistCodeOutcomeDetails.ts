@@ -28,7 +28,7 @@ import {
  */
 export interface ActivistCodeOutcomeDetails {
     /**
-     * Describes whether this outcome detail is being created, deleted, or updated. Which operations are accepted varies by outcome type. Defaults to create.
+     * Describes whether this outcome detail is being created, deleted, or updated. Defaults to create.
      * @type {string}
      * @memberof ActivistCodeOutcomeDetails
      */

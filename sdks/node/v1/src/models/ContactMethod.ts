@@ -29,7 +29,7 @@ export const ContactMethod = {
     DialerCall: 'dialer_call',
     PhoneCall: 'phone_call',
     DoorKnock: 'door_knock',
-    Event: 'Event',
+    Event: 'event',
     HotSpot: 'hot_spot',
     OneOnOne: 'one_on_one',
     WebInteraction: 'web_interaction'

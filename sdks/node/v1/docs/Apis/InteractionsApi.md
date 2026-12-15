@@ -17,7 +17,7 @@ All URIs are relative to *https://api.movementinfrastructure.org*
 
 Get Exchange pipeline statuses by correlation or interaction ID
 
-    Returns Exchange pipeline statuses filtered by either correlationId or interactionId.  Supports cursor-based pagination.
+    Returns Exchange pipeline statuses filtered by either correlationId or interactionId. Supports cursor-based pagination.
 
 ### Parameters
 
@@ -48,7 +48,7 @@ Get Exchange pipeline statuses by correlation or interaction ID
 
 Get Exchange pipeline statuses by date range
 
-    Returns Exchange pipeline statuses for interactions published within the specified date range.  Supports cursor-based pagination. Maximum date range is 30 days.
+    Returns Exchange pipeline statuses for interactions published within the specified date range. Supports cursor-based pagination. Maximum date range is 30 days.
 
 ### Parameters
 
@@ -108,7 +108,7 @@ Get external API transactions by interactionId
 
 Post interactions data
 
-    This endpoint is used to post interactions data to the Interactions API that will be published to Pub/Sub.  A maximum of 100 interactions can be submitted per request.
+    This endpoint is used to post interactions data to the Interactions API that will be published to Pub/Sub. A maximum of 100 interactions can be submitted per request.
 
 ### Parameters
 
@@ -144,7 +144,7 @@ Get external API transaction logs by date range
 |------------- | ------------- | ------------- | -------------|
 | **version** | **String**|  | [default to 1] |
 | **startDate** | **Date**| Beginning of date range to show transactions for (inclusive). Must be provided in UTC, and be within 30 days of endDate. | [optional] [default to null] |
-| **endDate** | **Date**| End of date range to show transactions for (inclusive). Defaults to current date/time if not provided. Must be provided in UTC if specified,              and be within 30 days of startDate. | [optional] [default to null] |
+| **endDate** | **Date**| End of date range to show transactions for (inclusive). Defaults to current date/time if not provided. Must be provided in UTC if specified,             and be within 30 days of startDate. | [optional] [default to null] |
 | **showOnlyFailedTransactions** | **Boolean**| When true, will return only transactions with Failed, Invalid, or Duplicate status. True by default. | [optional] [default to true] |
 
 ### Return type
