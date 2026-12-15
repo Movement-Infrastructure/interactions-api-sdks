@@ -32,7 +32,7 @@ const (
 	CONTACTMETHOD_DIALER_CALL     ContactMethod = "dialer_call"
 	CONTACTMETHOD_PHONE_CALL      ContactMethod = "phone_call"
 	CONTACTMETHOD_DOOR_KNOCK      ContactMethod = "door_knock"
-	CONTACTMETHOD_EVENT           ContactMethod = "Event"
+	CONTACTMETHOD_EVENT           ContactMethod = "event"
 	CONTACTMETHOD_HOT_SPOT        ContactMethod = "hot_spot"
 	CONTACTMETHOD_ONE_ON_ONE      ContactMethod = "one_on_one"
 	CONTACTMETHOD_WEB_INTERACTION ContactMethod = "web_interaction"
@@ -51,7 +51,7 @@ var AllowedContactMethodEnumValues = []ContactMethod{
 	"dialer_call",
 	"phone_call",
 	"door_knock",
-	"Event",
+	"event",
 	"hot_spot",
 	"one_on_one",
 	"web_interaction",

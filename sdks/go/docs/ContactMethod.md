@@ -25,7 +25,7 @@
 
 * `DOOR_KNOCK` (value: `"door_knock"`)
 
-* `EVENT` (value: `"Event"`)
+* `EVENT` (value: `"event"`)
 
 * `HOT_SPOT` (value: `"hot_spot"`)
 

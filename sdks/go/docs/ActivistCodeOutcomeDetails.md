@@ -4,7 +4,7 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Operation** | Pointer to **string** | Describes whether this outcome detail is being created, deleted, or updated. Which operations are accepted varies by outcome type. Defaults to create. | [optional] 
+**Operation** | Pointer to **string** | Describes whether this outcome detail is being created, deleted, or updated. Defaults to create. | [optional] 
 **Type** | Pointer to **string** | This field categorizes the type of detailed outcome information being provided. | [optional] 
 **Value** | [**ActivistCode**](ActivistCode.md) |  | 
 

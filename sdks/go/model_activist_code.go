@@ -22,7 +22,7 @@ var _ MappedNullable = &ActivistCode{}
 
 // ActivistCode struct for ActivistCode
 type ActivistCode struct {
-	// Unique identifier for an activist code;  the value may be retrieved from the system that sourced the activist code
+	// Unique identifier for an activist code; the value may be retrieved from the system that sourced the activist code
 	ActivistCodeId NullableString `json:"activistCodeId,omitempty"`
 	// The question or information prompted during the interaction
 	Text string `json:"text"`

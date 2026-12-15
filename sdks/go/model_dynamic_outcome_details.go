@@ -18,7 +18,7 @@ import (
 // checks if the DynamicOutcomeDetails type satisfies the MappedNullable interface at compile time
 var _ MappedNullable = &DynamicOutcomeDetails{}
 
-// DynamicOutcomeDetails Represents a generic Outcome Details object;  does not have any validation rules or JSON format limitations
+// DynamicOutcomeDetails Represents a generic Outcome Details object; does not have any validation rules or JSON format limitations
 type DynamicOutcomeDetails struct {
 	Operation *OutcomeDetailOperation `json:"operation,omitempty"`
 	// This field categorizes the type of detailed outcome information being provided.

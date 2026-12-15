@@ -22,9 +22,9 @@ var _ MappedNullable = &CanvasserDetails{}
 
 // CanvasserDetails Represents canvasser details for the individual who conducted the outreach attempt.
 type CanvasserDetails struct {
-	// Type of the canvasser identifier specified in 'id'.  Required when Canvasser is provided.
+	// Type of the canvasser identifier specified in 'id'. Required when Canvasser is provided.
 	Type string `json:"type"`
-	// The actual canvasser identifier used during the outreach attempt.  Examples: user ID, employee number, volunteer ID, etc.  Required when Canvasser is provided.
+	// The actual canvasser identifier used during the outreach attempt. Examples: user ID, employee number, volunteer ID, etc. Required when Canvasser is provided.
 	Id string `json:"id"`
 }
 
