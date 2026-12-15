@@ -28,7 +28,7 @@ using OpenAPIDateConverter = Ddx.InteractionsApi.Client.OpenAPIDateConverter;
 namespace Ddx.InteractionsApi.Model
 {
     /// <summary>
-    /// Represents a generic Outcome Details object;  does not have any validation rules or JSON format limitations
+    /// Represents a generic Outcome Details object; does not have any validation rules or JSON format limitations
     /// </summary>
     [DataContract(Name = "DynamicOutcomeDetails")]
     public partial class DynamicOutcomeDetails : IValidatableObject

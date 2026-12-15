@@ -6,7 +6,7 @@ Represents a communication consent response (\"opted_in\" or \"opted_out\").
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**operation** | **str** | Describes whether this outcome detail is being created, deleted, or updated. Which operations are accepted varies by outcome type. Defaults to create. | [optional] 
+**operation** | **str** | Describes whether this outcome detail is being created, deleted, or updated. Defaults to create. | [optional] 
 **type** | **str** | This field categorizes the type of detailed outcome information being provided. | [optional] 
 **value** | [**CommunicationConsent**](CommunicationConsent.md) |  | 
 

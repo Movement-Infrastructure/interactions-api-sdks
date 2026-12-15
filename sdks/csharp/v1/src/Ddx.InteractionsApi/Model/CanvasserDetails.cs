@@ -41,8 +41,8 @@ namespace Ddx.InteractionsApi.Model
         /// <summary>
         /// Initializes a new instance of the <see cref="CanvasserDetails" /> class.
         /// </summary>
-        /// <param name="type">Type of the canvasser identifier specified in &#39;id&#39;.  Required when Canvasser is provided. (required).</param>
-        /// <param name="id">The actual canvasser identifier used during the outreach attempt.  Examples: user ID, employee number, volunteer ID, etc.  Required when Canvasser is provided. (required).</param>
+        /// <param name="type">Type of the canvasser identifier specified in &#39;id&#39;. Required when Canvasser is provided. (required).</param>
+        /// <param name="id">The actual canvasser identifier used during the outreach attempt. Examples: user ID, employee number, volunteer ID, etc. Required when Canvasser is provided. (required).</param>
         public CanvasserDetails(string type = default(string), string id = default(string))
         {
             // to ensure "type" is required (not null)
@@ -60,16 +60,16 @@ namespace Ddx.InteractionsApi.Model
         }
 
         /// <summary>
-        /// Type of the canvasser identifier specified in &#39;id&#39;.  Required when Canvasser is provided.
+        /// Type of the canvasser identifier specified in &#39;id&#39;. Required when Canvasser is provided.
         /// </summary>
-        /// <value>Type of the canvasser identifier specified in &#39;id&#39;.  Required when Canvasser is provided.</value>
+        /// <value>Type of the canvasser identifier specified in &#39;id&#39;. Required when Canvasser is provided.</value>
         [DataMember(Name = "type", IsRequired = true, EmitDefaultValue = true)]
         public string Type { get; set; }
 
         /// <summary>
-        /// The actual canvasser identifier used during the outreach attempt.  Examples: user ID, employee number, volunteer ID, etc.  Required when Canvasser is provided.
+        /// The actual canvasser identifier used during the outreach attempt. Examples: user ID, employee number, volunteer ID, etc. Required when Canvasser is provided.
         /// </summary>
-        /// <value>The actual canvasser identifier used during the outreach attempt.  Examples: user ID, employee number, volunteer ID, etc.  Required when Canvasser is provided.</value>
+        /// <value>The actual canvasser identifier used during the outreach attempt. Examples: user ID, employee number, volunteer ID, etc. Required when Canvasser is provided.</value>
         [DataMember(Name = "id", IsRequired = true, EmitDefaultValue = true)]
         public string Id { get; set; }
 

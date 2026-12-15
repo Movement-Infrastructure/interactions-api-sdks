@@ -15,7 +15,7 @@ require 'time'
 
 module DdxInteractionsApi
   class ActivistCode
-    # Unique identifier for an activist code;  the value may be retrieved from the system that sourced the activist code
+    # Unique identifier for an activist code; the value may be retrieved from the system that sourced the activist code
     attr_accessor :activist_code_id
 
     # The question or information prompted during the interaction

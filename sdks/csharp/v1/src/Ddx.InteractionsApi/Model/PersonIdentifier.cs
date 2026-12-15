@@ -41,8 +41,8 @@ namespace Ddx.InteractionsApi.Model
         /// <summary>
         /// Initializes a new instance of the <see cref="PersonIdentifier" /> class.
         /// </summary>
-        /// <param name="id">A primary identifier for tracking individual voters. This can be an integer (e.g. for DNC person_ids),  a string (for UUIDs, phone numbers), or other identifier formats depending on the source system.  Used to link voter records across different data sources and track in-state voter history over time. (required).</param>
-        /// <param name="type">Type of identifier or source system that generated the id.  Examples include \&quot;VAN\&quot;, \&quot;phone\&quot;, \&quot;slimCRM\&quot;, \&quot;DNC\&quot;, \&quot;SOS\&quot;, etc.   This field indicates the origin or authority of the person identifier. (required).</param>
+        /// <param name="id">A primary identifier for tracking individual voters. This can be an integer (e.g. for DNC person_ids), a string (for UUIDs, phone numbers), or other identifier formats depending on the source system. Used to link voter records across different data sources and track in-state voter history over time. (required).</param>
+        /// <param name="type">Type of identifier or source system that generated the id. Examples include \&quot;VAN\&quot;, \&quot;phone\&quot;, \&quot;slimCRM\&quot;, \&quot;DNC\&quot;, \&quot;SOS\&quot;, etc.  This field indicates the origin or authority of the person identifier. (required).</param>
         public PersonIdentifier(string id = default(string), string type = default(string))
         {
             // to ensure "id" is required (not null)
@@ -60,16 +60,16 @@ namespace Ddx.InteractionsApi.Model
         }
 
         /// <summary>
-        /// A primary identifier for tracking individual voters. This can be an integer (e.g. for DNC person_ids),  a string (for UUIDs, phone numbers), or other identifier formats depending on the source system.  Used to link voter records across different data sources and track in-state voter history over time.
+        /// A primary identifier for tracking individual voters. This can be an integer (e.g. for DNC person_ids), a string (for UUIDs, phone numbers), or other identifier formats depending on the source system. Used to link voter records across different data sources and track in-state voter history over time.
         /// </summary>
-        /// <value>A primary identifier for tracking individual voters. This can be an integer (e.g. for DNC person_ids),  a string (for UUIDs, phone numbers), or other identifier formats depending on the source system.  Used to link voter records across different data sources and track in-state voter history over time.</value>
+        /// <value>A primary identifier for tracking individual voters. This can be an integer (e.g. for DNC person_ids), a string (for UUIDs, phone numbers), or other identifier formats depending on the source system. Used to link voter records across different data sources and track in-state voter history over time.</value>
         [DataMember(Name = "id", IsRequired = true, EmitDefaultValue = true)]
         public string Id { get; set; }
 
         /// <summary>
-        /// Type of identifier or source system that generated the id.  Examples include \&quot;VAN\&quot;, \&quot;phone\&quot;, \&quot;slimCRM\&quot;, \&quot;DNC\&quot;, \&quot;SOS\&quot;, etc.   This field indicates the origin or authority of the person identifier.
+        /// Type of identifier or source system that generated the id. Examples include \&quot;VAN\&quot;, \&quot;phone\&quot;, \&quot;slimCRM\&quot;, \&quot;DNC\&quot;, \&quot;SOS\&quot;, etc.  This field indicates the origin or authority of the person identifier.
         /// </summary>
-        /// <value>Type of identifier or source system that generated the id.  Examples include \&quot;VAN\&quot;, \&quot;phone\&quot;, \&quot;slimCRM\&quot;, \&quot;DNC\&quot;, \&quot;SOS\&quot;, etc.   This field indicates the origin or authority of the person identifier.</value>
+        /// <value>Type of identifier or source system that generated the id. Examples include \&quot;VAN\&quot;, \&quot;phone\&quot;, \&quot;slimCRM\&quot;, \&quot;DNC\&quot;, \&quot;SOS\&quot;, etc.  This field indicates the origin or authority of the person identifier.</value>
         [DataMember(Name = "type", IsRequired = true, EmitDefaultValue = true)]
         public string Type { get; set; }
 

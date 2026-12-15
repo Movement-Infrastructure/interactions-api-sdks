@@ -21,7 +21,7 @@ module DdxInteractionsApi
     # Display name for the destination
     attr_accessor :name
 
-    # Indicator of whether the destination integrates with NGP VAN  and requires an associated VAN External API Key
+    # Indicator of whether the destination integrates with NGP VAN and requires an associated VAN External API Key
     attr_accessor :is_van_destination
 
     # Attribute mapping from ruby-style variable name to JSON key.

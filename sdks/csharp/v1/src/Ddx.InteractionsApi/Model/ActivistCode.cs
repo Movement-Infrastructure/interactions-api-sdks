@@ -41,7 +41,7 @@ namespace Ddx.InteractionsApi.Model
         /// <summary>
         /// Initializes a new instance of the <see cref="ActivistCode" /> class.
         /// </summary>
-        /// <param name="activistCodeId">Unique identifier for an activist code;  the value may be retrieved from the system that sourced the activist code.</param>
+        /// <param name="activistCodeId">Unique identifier for an activist code; the value may be retrieved from the system that sourced the activist code.</param>
         /// <param name="text">The question or information prompted during the interaction (required).</param>
         public ActivistCode(string activistCodeId = default(string), string text = default(string))
         {
@@ -55,9 +55,9 @@ namespace Ddx.InteractionsApi.Model
         }
 
         /// <summary>
-        /// Unique identifier for an activist code;  the value may be retrieved from the system that sourced the activist code
+        /// Unique identifier for an activist code; the value may be retrieved from the system that sourced the activist code
         /// </summary>
-        /// <value>Unique identifier for an activist code;  the value may be retrieved from the system that sourced the activist code</value>
+        /// <value>Unique identifier for an activist code; the value may be retrieved from the system that sourced the activist code</value>
         [DataMember(Name = "activistCodeId", EmitDefaultValue = true)]
         public string ActivistCodeId { get; set; }
 

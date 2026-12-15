@@ -22,7 +22,7 @@ var _ MappedNullable = &ActivistCodeOutcomeDetails{}
 
 // ActivistCodeOutcomeDetails Represents an activist code (e.g. affiliation, activity, or interest) acquired during an interaction.
 type ActivistCodeOutcomeDetails struct {
-	// Describes whether this outcome detail is being created, deleted, or updated. Which operations are accepted varies by outcome type. Defaults to create.
+	// Describes whether this outcome detail is being created, deleted, or updated. Defaults to create.
 	Operation *string `json:"operation,omitempty"`
 	// This field categorizes the type of detailed outcome information being provided.
 	Type  *string      `json:"type,omitempty"`

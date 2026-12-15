@@ -100,9 +100,9 @@ namespace Ddx.InteractionsApi.Model
         DoorKnock,
 
         /// <summary>
-        /// Enum Event for value: Event
+        /// Enum Event for value: event
         /// </summary>
-        [EnumMember(Value = "Event")]
+        [EnumMember(Value = "event")]
         Event,
 
         /// <summary>

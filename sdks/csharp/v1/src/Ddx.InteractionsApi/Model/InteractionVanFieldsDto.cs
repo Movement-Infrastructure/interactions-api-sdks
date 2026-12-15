@@ -28,7 +28,7 @@ using OpenAPIDateConverter = Ddx.InteractionsApi.Client.OpenAPIDateConverter;
 namespace Ddx.InteractionsApi.Model
 {
     /// <summary>
-    /// VAN-specific data for an interaction. Must be provided if if the Interactions API Key used on the request  is configured with VAN as a destination.
+    /// VAN-specific data for an interaction. Must be provided if if the Interactions API Key used on the request is configured with VAN as a destination.
     /// </summary>
     [DataContract(Name = "InteractionVanFieldsDto")]
     public partial class InteractionVanFieldsDto : IValidatableObject
@@ -36,8 +36,8 @@ namespace Ddx.InteractionsApi.Model
         /// <summary>
         /// Initializes a new instance of the <see cref="InteractionVanFieldsDto" /> class.
         /// </summary>
-        /// <param name="contactTypeId">VAN contact type ID. Must match a Contact Type accessible to the destination VAN committee.  See https://docs.ngpvan.com/reference/canvassresponsescontacttypes for details on retrieving accessible contact types..</param>
-        /// <param name="resultCodeId">VAN contact attempt result code, representing the result of that contact attempt. Result code availibility varies based on  contact type, so this value must represent a code that is available to the Contact Type ID specified above.  See https://docs.ngpvan.com/reference/canvassresponsesresultcodes to view Result Codes accessible to the destination VAN committee..</param>
+        /// <param name="contactTypeId">VAN contact type ID. Must match a Contact Type accessible to the destination VAN committee. See https://docs.ngpvan.com/reference/canvassresponsescontacttypes for details on retrieving accessible contact types..</param>
+        /// <param name="resultCodeId">VAN contact attempt result code, representing the result of that contact attempt. Result code availibility varies based on contact type, so this value must represent a code that is available to the Contact Type ID specified above. See https://docs.ngpvan.com/reference/canvassresponsesresultcodes to view Result Codes accessible to the destination VAN committee..</param>
         public InteractionVanFieldsDto(string contactTypeId = default(string), string resultCodeId = default(string))
         {
             this.ContactTypeId = contactTypeId;
@@ -45,16 +45,16 @@ namespace Ddx.InteractionsApi.Model
         }
 
         /// <summary>
-        /// VAN contact type ID. Must match a Contact Type accessible to the destination VAN committee.  See https://docs.ngpvan.com/reference/canvassresponsescontacttypes for details on retrieving accessible contact types.
+        /// VAN contact type ID. Must match a Contact Type accessible to the destination VAN committee. See https://docs.ngpvan.com/reference/canvassresponsescontacttypes for details on retrieving accessible contact types.
         /// </summary>
-        /// <value>VAN contact type ID. Must match a Contact Type accessible to the destination VAN committee.  See https://docs.ngpvan.com/reference/canvassresponsescontacttypes for details on retrieving accessible contact types.</value>
+        /// <value>VAN contact type ID. Must match a Contact Type accessible to the destination VAN committee. See https://docs.ngpvan.com/reference/canvassresponsescontacttypes for details on retrieving accessible contact types.</value>
         [DataMember(Name = "contactTypeId", EmitDefaultValue = false)]
         public string ContactTypeId { get; set; }
 
         /// <summary>
-        /// VAN contact attempt result code, representing the result of that contact attempt. Result code availibility varies based on  contact type, so this value must represent a code that is available to the Contact Type ID specified above.  See https://docs.ngpvan.com/reference/canvassresponsesresultcodes to view Result Codes accessible to the destination VAN committee.
+        /// VAN contact attempt result code, representing the result of that contact attempt. Result code availibility varies based on contact type, so this value must represent a code that is available to the Contact Type ID specified above. See https://docs.ngpvan.com/reference/canvassresponsesresultcodes to view Result Codes accessible to the destination VAN committee.
         /// </summary>
-        /// <value>VAN contact attempt result code, representing the result of that contact attempt. Result code availibility varies based on  contact type, so this value must represent a code that is available to the Contact Type ID specified above.  See https://docs.ngpvan.com/reference/canvassresponsesresultcodes to view Result Codes accessible to the destination VAN committee.</value>
+        /// <value>VAN contact attempt result code, representing the result of that contact attempt. Result code availibility varies based on contact type, so this value must represent a code that is available to the Contact Type ID specified above. See https://docs.ngpvan.com/reference/canvassresponsesresultcodes to view Result Codes accessible to the destination VAN committee.</value>
         [DataMember(Name = "resultCodeId", EmitDefaultValue = true)]
         public string ResultCodeId { get; set; }
 

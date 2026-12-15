@@ -16,7 +16,7 @@ require 'time'
 module DdxInteractionsApi
   # Represents a survey question and response obtained from an interaction.
   class SurveyResponseOutcomeDetails
-    # Describes whether this outcome detail is being created, deleted, or updated. Which operations are accepted varies by outcome type. Defaults to create.
+    # Describes whether this outcome detail is being created, deleted, or updated. Defaults to create.
     attr_accessor :operation
 
     # This field categorizes the type of detailed outcome information being provided.

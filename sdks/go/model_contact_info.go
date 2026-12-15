@@ -18,7 +18,7 @@ import (
 // checks if the ContactInfo type satisfies the MappedNullable interface at compile time
 var _ MappedNullable = &ContactInfo{}
 
-// ContactInfo Represents contact information for a person being interacted with, including email, phone, or address.  Can be used to match a person if an Id is not known
+// ContactInfo Represents contact information for a person being interacted with, including email, phone, or address. Can be used to match a person if an Id is not known
 type ContactInfo struct {
 	// Email addresses of the person being interacted with.
 	Email []string `json:"email,omitempty"`

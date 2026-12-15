@@ -5,7 +5,7 @@ Represents an activist code (e.g. affiliation, activity, or interest) acquired d
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Operation** | **string** | Describes whether this outcome detail is being created, deleted, or updated. Which operations are accepted varies by outcome type. Defaults to create. | [optional] 
+**Operation** | **string** | Describes whether this outcome detail is being created, deleted, or updated. Defaults to create. | [optional] 
 **Type** | **string** | This field categorizes the type of detailed outcome information being provided. | [optional] 
 **Value** | [**ActivistCode**](ActivistCode.md) |  | 
 

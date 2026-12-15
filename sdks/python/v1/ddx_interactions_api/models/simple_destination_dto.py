@@ -29,7 +29,7 @@ class SimpleDestinationDto(BaseModel):
     """ # noqa: E501
     id: StrictInt = Field(description="Unique identifier for the destination")
     name: Optional[StrictStr] = Field(default=None, description="Display name for the destination")
-    is_van_destination: Optional[StrictBool] = Field(default=None, description="Indicator of whether the destination integrates with NGP VAN  and requires an associated VAN External API Key", alias="isVanDestination")
+    is_van_destination: Optional[StrictBool] = Field(default=None, description="Indicator of whether the destination integrates with NGP VAN and requires an associated VAN External API Key", alias="isVanDestination")
     __properties: ClassVar[List[str]] = ["id", "name", "isVanDestination"]
 
     model_config = ConfigDict(

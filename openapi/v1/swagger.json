@@ -1,5 +1,5 @@
 {
-  "openapi": "3.0.1",
+  "openapi": "3.0.4",
   "info": {
     "title": "Interactions API",
     "description": "Interactions API documentation",
@@ -72,7 +72,7 @@
           "Interactions"
         ],
         "summary": "Post interactions data",
-        "description": "This endpoint is used to post interactions data to the Interactions API that will be published to Pub/Sub.\r\nA maximum of 100 interactions can be submitted per request.",
+        "description": "This endpoint is used to post interactions data to the Interactions API that will be published to Pub/Sub.\nA maximum of 100 interactions can be submitted per request.",
         "parameters": [
           {
             "name": "version",
@@ -248,7 +248,7 @@
           {
             "name": "endDate",
             "in": "query",
-            "description": "End of date range to show transactions for (inclusive). Defaults to current date/time if not provided. Must be provided in UTC if specified,\r\n            and be within 30 days of startDate.",
+            "description": "End of date range to show transactions for (inclusive). Defaults to current date/time if not provided. Must be provided in UTC if specified,\n            and be within 30 days of startDate.",
             "schema": {
               "type": "string",
               "format": "date-time"
@@ -303,7 +303,7 @@
           "Interactions"
         ],
         "summary": "Get Exchange pipeline statuses by correlation or interaction ID",
-        "description": "Returns Exchange pipeline statuses filtered by either correlationId or interactionId.\r\nSupports cursor-based pagination.",
+        "description": "Returns Exchange pipeline statuses filtered by either correlationId or interactionId.\nSupports cursor-based pagination.",
         "parameters": [
           {
             "name": "correlationId",
@@ -382,7 +382,7 @@
           "Interactions"
         ],
         "summary": "Get Exchange pipeline statuses by date range",
-        "description": "Returns Exchange pipeline statuses for interactions published within the specified date range.\r\nSupports cursor-based pagination. Maximum date range is 30 days.",
+        "description": "Returns Exchange pipeline statuses for interactions published within the specified date range.\nSupports cursor-based pagination. Maximum date range is 30 days.",
         "parameters": [
           {
             "name": "startDate",
@@ -504,7 +504,7 @@
         "properties": {
           "activistCodeId": {
             "type": "string",
-            "description": "Unique identifier for an activist code;\r\nthe value may be retrieved from the system that sourced the activist code",
+            "description": "Unique identifier for an activist code;\nthe value may be retrieved from the system that sourced the activist code",
             "nullable": true
           },
           "text": {
@@ -528,7 +528,7 @@
               "delete"
             ],
             "type": "string",
-            "description": "Describes whether this outcome detail is being created, deleted, or updated. Which operations are accepted varies by outcome type. Defaults to create."
+            "description": "Describes whether this outcome detail is being created, deleted, or updated. Defaults to create."
           },
           "type": {
             "type": "string",
@@ -610,12 +610,12 @@
           "type": {
             "minLength": 1,
             "type": "string",
-            "description": "Type of the canvasser identifier specified in 'id'.\r\nRequired when Canvasser is provided."
+            "description": "Type of the canvasser identifier specified in 'id'.\nRequired when Canvasser is provided."
           },
           "id": {
             "minLength": 1,
             "type": "string",
-            "description": "The actual canvasser identifier used during the outreach attempt.\r\nExamples: user ID, employee number, volunteer ID, etc.\r\nRequired when Canvasser is provided."
+            "description": "The actual canvasser identifier used during the outreach attempt.\nExamples: user ID, employee number, volunteer ID, etc.\nRequired when Canvasser is provided."
           }
         },
         "additionalProperties": false,
@@ -668,7 +668,7 @@
               "delete"
             ],
             "type": "string",
-            "description": "Describes whether this outcome detail is being created, deleted, or updated. Which operations are accepted varies by outcome type. Defaults to create."
+            "description": "Describes whether this outcome detail is being created, deleted, or updated. Defaults to create."
           },
           "type": {
             "type": "string",
@@ -740,7 +740,7 @@
           }
         },
         "additionalProperties": false,
-        "description": "Represents contact information for a person being interacted with, including email, phone, or address.\r\nCan be used to match a person if an Id is not known"
+        "description": "Represents contact information for a person being interacted with, including email, phone, or address.\nCan be used to match a person if an Id is not known"
       },
       "ContactMethod": {
         "enum": [
@@ -755,7 +755,7 @@
           "dialer_call",
           "phone_call",
           "door_knock",
-          "Event",
+          "event",
           "hot_spot",
           "one_on_one",
           "web_interaction"
@@ -773,14 +773,14 @@
           },
           "type": {
             "type": "string",
-            "description": "Type of the channel specified in 'value'. Required when Channel is provided.\r\n            \r\nRecognized types:\r\n- \"phone_number\": Indicates `value` is a phone number; `value` must be in E.164 format (e.g., +14155552671).\r\n- \"email\": Indicates `value` is an email address.\r\n- [any other identifier]: Any type not listed above. `value` can be a string, an int or an arbitrary object."
+            "description": "Type of the channel specified in 'value'. Required when Channel is provided.\n            \nRecognized types:\n- \"phone_number\": Indicates `value` is a phone number; `value` must be in E.164 format (e.g., +14155552671).\n- \"email\": Indicates `value` is an email address.\n- [any other identifier]: Any type not listed above. `value` can be a string, an int or an arbitrary object."
           },
           "value": {
-            "description": "\nThe actual channel used during the outreach attempt. This field can be provided as a string or int though only the object form is shown here.\r\n\nExamples: +14155552671, name@org.org, @handle.\r\n\nRequired when Channel is provided."
+            "description": "\nThe actual channel used during the outreach attempt. This field can be provided as a string or int though only the object form is shown here.\n\nExamples: +14155552671, name@org.org, @handle.\n\nRequired when Channel is provided."
           }
         },
         "additionalProperties": false,
-        "description": "Represents a generic Channel Details object;\r\ndoes not have any validation rules or JSON format limitations except where noted below."
+        "description": "Represents a generic Channel Details object;\ndoes not have any validation rules or JSON format limitations except where noted below."
       },
       "DynamicOutcomeDetails": {
         "title": "Outcome",
@@ -798,7 +798,7 @@
           }
         },
         "additionalProperties": false,
-        "description": "Represents a generic Outcome Details object;\r\ndoes not have any validation rules or JSON format limitations"
+        "description": "Represents a generic Outcome Details object;\ndoes not have any validation rules or JSON format limitations"
       },
       "EventDetails": {
         "required": [
@@ -874,7 +874,7 @@
               "update"
             ],
             "type": "string",
-            "description": "Describes whether this outcome detail is being created, deleted, or updated. Which operations are accepted varies by outcome type. Defaults to create."
+            "description": "Describes whether this outcome detail is being created, deleted, or updated. Defaults to create."
           },
           "type": {
             "type": "string",
@@ -1041,7 +1041,7 @@
         "properties": {
           "interactionId": {
             "type": "string",
-            "description": "Optional ID used to identify a specific interaction.\r\nThis ID should only be provided in the initial request when re-sending data, and must use DDx-provided\r\ninteractionId value. If an existing ID is not provided to mark the interaction as a retry, Interactions API\r\nwill populate this ID field and include it in the response for future use if the interaction needs to be re-sent.",
+            "description": "Optional ID used to identify a specific interaction.\nThis ID should only be provided in the initial request when re-sending data, and must use DDx-provided\ninteractionId value. If an existing ID is not provided to mark the interaction as a retry, Interactions API\nwill populate this ID field and include it in the response for future use if the interaction needs to be re-sent.",
             "format": "uuid"
           },
           "person": {
@@ -1049,7 +1049,7 @@
             "items": {
               "$ref": "#/components/schemas/PersonIdentifier"
             },
-            "description": "Optional array of person identifiers representing all IDs from any vendor system for the person interacted with. Each identifier can\r\ncontain an ID and type of ID indicating source system. If contact information for a person involved in the interaction is not provided, at least one ID is required. \r\nA maximum of 100 IDs are allowed per interaction.\r\nAn ID of type 'VAN' must be present if VAN is included as a destination, even if contact information is provided. Each person identifier type can appear at most once\r\nin the array (i.e. no duplicate types are allowed).",
+            "description": "Optional array of person identifiers representing all IDs from any vendor system for the person interacted with. Each identifier can\ncontain an ID and type of ID indicating source system. If contact information for a person involved in the interaction is not provided, at least one ID is required. \nA maximum of 100 IDs are allowed per interaction.\nAn ID of type 'VAN' must be present if VAN is included as a destination, even if contact information is provided. Each person identifier type can appear at most once\nin the array (i.e. no duplicate types are allowed).",
             "nullable": true
           },
           "contactInfo": {
@@ -1076,7 +1076,7 @@
                 "type": "object"
               }
             },
-            "description": "Channel-of-contact details used during the outreach attempt.\r\nIf the `type` is recognized as an Address Channel (type = \"address\"), the `value` will be deserialized to that object type.\r\nOther string-based types have specific validation documented in the \"Channel\" section below, like \"phone_number\".\r\nIf the `type` is unrecognized, the payload will be deserialized to an unvalidated, loosely typed object for flexibility.",
+            "description": "Channel-of-contact details used during the outreach attempt.\nIf the `type` is recognized as an Address Channel (type = \"address\"), the `value` will be deserialized to that object type.\nOther string-based types have specific validation documented in the \"Channel\" section below, like \"phone_number\".\nIf the `type` is unrecognized, the payload will be deserialized to an unvalidated, loosely typed object for flexibility.",
             "nullable": true,
             "discriminator": {
               "propertyName": "type",
@@ -1090,11 +1090,11 @@
             "maxLength": 2,
             "minLength": 2,
             "type": "string",
-            "description": "2-character US state postal abbreviation (e.g., AL, WY).\r\nUse \"NA\" when the state is unknown.\r\nMust be a valid uppercase state code."
+            "description": "2-character US state postal abbreviation (e.g., AL, WY).\nUse \"NA\" when the state is unknown.\nMust be a valid uppercase state code."
           },
           "attemptDateTime": {
             "type": "string",
-            "description": "The date and time when the outreach attempt occurred, as reported by the vendor\r\nand normalized to Coordinated Universal Time (UTC).",
+            "description": "The date and time when the outreach attempt occurred, as reported by the vendor\nand normalized to Coordinated Universal Time (UTC).",
             "format": "date-time"
           },
           "method": {
@@ -1105,20 +1105,20 @@
             "items": {
               "$ref": "#/components/schemas/CommitteeDetails"
             },
-            "description": "Array of entities (campaign, state party, etc.) that conducted or logged the outreach attempt.\r\nCommittee objects consist of a type and an identifier, and at least one committee must be provided."
+            "description": "Array of entities (campaign, state party, etc.) that conducted or logged the outreach attempt.\nCommittee objects consist of a type and an identifier, and at least one committee must be provided."
           },
           "canvasser": {
             "type": "array",
             "items": {
               "$ref": "#/components/schemas/CanvasserDetails"
             },
-            "description": "Array of canvasser details for the individual who conducted the outreach attempt, as reported by the vendor.\r\nOptional object containing identifier and identifier type.",
+            "description": "Array of canvasser details for the individual who conducted the outreach attempt, as reported by the vendor.\nOptional object containing identifier and identifier type.",
             "nullable": true
           },
           "vendorSource": {
             "minLength": 1,
             "type": "string",
-            "description": "Canonical name of the vendor or tool used to facilitate the outreach attempt.\r\nThis field reflects the platform through which the contact was made, not necessarily where the data was ingested from."
+            "description": "Canonical name of the vendor or tool used to facilitate the outreach attempt.\nThis field reflects the platform through which the contact was made, not necessarily where the data was ingested from."
           },
           "outcome": {
             "$ref": "#/components/schemas/Outcome"
@@ -1167,19 +1167,19 @@
                 }
               }
             },
-            "description": "Optional array of objects that provide additional context around the results of an interaction, such as activist codes or survey responses.\r\nIf the type is recognized as an Activist Code Outcome (type = \"activist_code\"),\r\nCommunication Consent Outcome (type = \"communication_consent\"), Survey Response Outcome\r\n(type = \"survey_response\"), or Event Signup (type = \"event_signup\") it will be deserialized to that type.\r\nIf the type is unrecognized, it will be deserialized to an unvalidated, loosely typed object for flexibility.\r\nType validation for some fields may be narrower based on destination; for example, survey response `questionId` and `responseId`\r\nmust be integers when sent to VAN or DDx Exchange. See\r\n[VAN Canvass Responses as a Destination](/docs/detailed-guide-integrating-with-van-canvass-response-endpoint) and\r\n[DDx Exchange as a Destination](/docs/tech-partners-detailed-guide-integrating-with-ddx-exchange).",
+            "description": "Optional array of objects that provide additional context around the results of an interaction, such as activist codes or survey responses.\nIf the type is recognized as an Activist Code Outcome (type = \"activist_code\"),\nCommunication Consent Outcome (type = \"communication_consent\"), Survey Response Outcome\n(type = \"survey_response\"), or Event Signup (type = \"event_signup\") it will be deserialized to that type.\nIf the type is unrecognized, it will be deserialized to an unvalidated, loosely typed object for flexibility.\nType validation for some fields may be narrower based on destination; for example, survey response `questionId` and `responseId`\nmust be integers when sent to VAN or DDx Exchange. See\n[VAN Canvass Responses as a Destination](/docs/detailed-guide-integrating-with-van-canvass-response-endpoint) and\n[DDx Exchange as a Destination](/docs/tech-partners-detailed-guide-integrating-with-ddx-exchange).",
             "nullable": true
           },
           "threadId": {
             "maxLength": 100,
             "minLength": 0,
             "type": "string",
-            "description": "Unique identifier for interactions that took place during the same conversation or set of conversations.\r\nUsed to group related interactions together. Maximum length of 100 characters.",
+            "description": "Unique identifier for interactions that took place during the same conversation or set of conversations.\nUsed to group related interactions together. Maximum length of 100 characters.",
             "nullable": true
           },
           "jsonMetadata": {
             "type": "string",
-            "description": "Additional metadata in JSON format related to the interaction.\r\nMust be valid JSON when provided. Can contain arbitrary structured data relevant to the interaction.",
+            "description": "Additional metadata in JSON format related to the interaction.\nMust be valid JSON when provided. Can contain arbitrary structured data relevant to the interaction.",
             "nullable": true
           },
           "vanFields": {
@@ -1190,7 +1190,7 @@
             "items": {
               "$ref": "#/components/schemas/InitiativeDto"
             },
-            "description": "Optional array of initiatives associated with the interaction, such as campaign IDs.\r\nEach initiative can contain a type and an identifier.",
+            "description": "Optional array of initiatives associated with the interaction, such as campaign IDs.\nEach initiative can contain a type and an identifier.",
             "nullable": true
           }
         },
@@ -1214,16 +1214,16 @@
         "properties": {
           "contactTypeId": {
             "type": "string",
-            "description": "VAN contact type ID. Must match a Contact Type accessible to the destination VAN committee.\r\nSee https://docs.ngpvan.com/reference/canvassresponsescontacttypes for details on retrieving accessible contact types."
+            "description": "VAN contact type ID. Must match a Contact Type accessible to the destination VAN committee.\nSee https://docs.ngpvan.com/reference/canvassresponsescontacttypes for details on retrieving accessible contact types."
           },
           "resultCodeId": {
             "type": "string",
-            "description": "VAN contact attempt result code, representing the result of that contact attempt. Result code availibility varies based on\r\ncontact type, so this value must represent a code that is available to the Contact Type ID specified above.\r\nSee https://docs.ngpvan.com/reference/canvassresponsesresultcodes to view Result Codes accessible to the destination VAN committee.",
+            "description": "VAN contact attempt result code, representing the result of that contact attempt. Result code availibility varies based on\ncontact type, so this value must represent a code that is available to the Contact Type ID specified above.\nSee https://docs.ngpvan.com/reference/canvassresponsesresultcodes to view Result Codes accessible to the destination VAN committee.",
             "nullable": true
           }
         },
         "additionalProperties": false,
-        "description": "VAN-specific data for an interaction. Must be provided if if the Interactions API Key used on the request\r\nis configured with VAN as a destination."
+        "description": "VAN-specific data for an interaction. Must be provided if if the Interactions API Key used on the request\nis configured with VAN as a destination."
       },
       "InteractionsBatchResultDto": {
         "type": "object",
@@ -1395,12 +1395,12 @@
           "id": {
             "minLength": 1,
             "type": "string",
-            "description": "A primary identifier for tracking individual voters. This can be an integer (e.g. for DNC person_ids),\r\na string (for UUIDs, phone numbers), or other identifier formats depending on the source system.\r\nUsed to link voter records across different data sources and track in-state voter history over time."
+            "description": "A primary identifier for tracking individual voters. This can be an integer (e.g. for DNC person_ids),\na string (for UUIDs, phone numbers), or other identifier formats depending on the source system.\nUsed to link voter records across different data sources and track in-state voter history over time."
           },
           "type": {
             "minLength": 1,
             "type": "string",
-            "description": "Type of identifier or source system that generated the id.\r\nExamples include \"VAN\", \"phone\", \"slimCRM\", \"DNC\", \"SOS\", etc. \r\nThis field indicates the origin or authority of the person identifier."
+            "description": "Type of identifier or source system that generated the id.\nExamples include \"VAN\", \"phone\", \"slimCRM\", \"DNC\", \"SOS\", etc. \nThis field indicates the origin or authority of the person identifier."
           }
         },
         "additionalProperties": false,
@@ -1495,7 +1495,7 @@
           },
           "isVanDestination": {
             "type": "boolean",
-            "description": "Indicator of whether the destination integrates with NGP VAN\r\nand requires an associated VAN External API Key"
+            "description": "Indicator of whether the destination integrates with NGP VAN\nand requires an associated VAN External API Key"
           }
         },
         "additionalProperties": false
@@ -1551,7 +1551,7 @@
         "properties": {
           "questionId": {
             "type": "string",
-            "description": "Unique identifier for the survey question being asked;\r\nthe value may be retrieved from the system that sourced the question.\r\nMust be an integer when VAN or DDx Exchange is a destination.",
+            "description": "Unique identifier for the survey question being asked;\nthe value may be retrieved from the system that sourced the question.\nMust be an integer when VAN or DDx Exchange is a destination.",
             "nullable": true
           },
           "questionText": {
@@ -1561,13 +1561,13 @@
           },
           "responseId": {
             "type": "string",
-            "description": "Unique identifier for the survey response associated with the question;\r\nthe value may be retrieved from the system that sourced the question.\r\nMust be an integer when VAN or DDx Exchange is a destination.",
+            "description": "Unique identifier for the survey response associated with the question;\nthe value may be retrieved from the system that sourced the question.\nMust be an integer when VAN or DDx Exchange is a destination.",
             "nullable": true
           },
           "responseText": {
             "minLength": 1,
             "type": "string",
-            "description": "An answer to the question.\r\nRequired when Survey Question text is provided."
+            "description": "An answer to the question.\nRequired when Survey Question text is provided."
           }
         },
         "additionalProperties": false
@@ -1585,7 +1585,7 @@
               "delete"
             ],
             "type": "string",
-            "description": "Describes whether this outcome detail is being created, deleted, or updated. Which operations are accepted varies by outcome type. Defaults to create."
+            "description": "Describes whether this outcome detail is being created, deleted, or updated. Defaults to create."
           },
           "type": {
             "type": "string",
@@ -1704,6 +1704,14 @@
   "security": [
     {
       "Basic": []
+    }
+  ],
+  "tags": [
+    {
+      "name": "Authentication Details"
+    },
+    {
+      "name": "Interactions"
     }
   ]
 }

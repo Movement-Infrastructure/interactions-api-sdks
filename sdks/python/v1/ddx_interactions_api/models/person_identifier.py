@@ -28,8 +28,8 @@ class PersonIdentifier(BaseModel):
     """
     Represents a person involved in an interaction, including their identifier and optional contact information.
     """ # noqa: E501
-    id: Annotated[str, Field(min_length=1, strict=True)] = Field(description="A primary identifier for tracking individual voters. This can be an integer (e.g. for DNC person_ids),  a string (for UUIDs, phone numbers), or other identifier formats depending on the source system.  Used to link voter records across different data sources and track in-state voter history over time.")
-    type: Annotated[str, Field(min_length=1, strict=True)] = Field(description="Type of identifier or source system that generated the id.  Examples include \"VAN\", \"phone\", \"slimCRM\", \"DNC\", \"SOS\", etc.   This field indicates the origin or authority of the person identifier.")
+    id: Annotated[str, Field(min_length=1, strict=True)] = Field(description="A primary identifier for tracking individual voters. This can be an integer (e.g. for DNC person_ids), a string (for UUIDs, phone numbers), or other identifier formats depending on the source system. Used to link voter records across different data sources and track in-state voter history over time.")
+    type: Annotated[str, Field(min_length=1, strict=True)] = Field(description="Type of identifier or source system that generated the id. Examples include \"VAN\", \"phone\", \"slimCRM\", \"DNC\", \"SOS\", etc.  This field indicates the origin or authority of the person identifier.")
     __properties: ClassVar[List[str]] = ["id", "type"]
 
     model_config = ConfigDict(

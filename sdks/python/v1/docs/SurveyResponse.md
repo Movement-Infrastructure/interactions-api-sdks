@@ -5,10 +5,10 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**question_id** | **str** | Unique identifier for the survey question being asked;  the value may be retrieved from the system that sourced the question.  Must be an integer when VAN or DDx Exchange is a destination. | [optional] 
+**question_id** | **str** | Unique identifier for the survey question being asked; the value may be retrieved from the system that sourced the question. Must be an integer when VAN or DDx Exchange is a destination. | [optional] 
 **question_text** | **str** | The question text presented during an interaction | 
-**response_id** | **str** | Unique identifier for the survey response associated with the question;  the value may be retrieved from the system that sourced the question.  Must be an integer when VAN or DDx Exchange is a destination. | [optional] 
-**response_text** | **str** | An answer to the question.  Required when Survey Question text is provided. | 
+**response_id** | **str** | Unique identifier for the survey response associated with the question; the value may be retrieved from the system that sourced the question. Must be an integer when VAN or DDx Exchange is a destination. | [optional] 
+**response_text** | **str** | An answer to the question. Required when Survey Question text is provided. | 
 
 ## Example
 

@@ -26,7 +26,7 @@ module DdxInteractionsApi
     DIALER_CALL = "dialer_call".freeze
     PHONE_CALL = "phone_call".freeze
     DOOR_KNOCK = "door_knock".freeze
-    EVENT = "Event".freeze
+    EVENT = "event".freeze
     HOT_SPOT = "hot_spot".freeze
     ONE_ON_ONE = "one_on_one".freeze
     WEB_INTERACTION = "web_interaction".freeze

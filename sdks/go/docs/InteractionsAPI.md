@@ -340,7 +340,7 @@ import (
 func main() {
 	version := "version_example" // string |  (default to "1")
 	startDate := time.Now() // time.Time | Beginning of date range to show transactions for (inclusive). Must be provided in UTC, and be within 30 days of endDate. (optional)
-	endDate := time.Now() // time.Time | End of date range to show transactions for (inclusive). Defaults to current date/time if not provided. Must be provided in UTC if specified,              and be within 30 days of startDate. (optional)
+	endDate := time.Now() // time.Time | End of date range to show transactions for (inclusive). Defaults to current date/time if not provided. Must be provided in UTC if specified,             and be within 30 days of startDate. (optional)
 	showOnlyFailedTransactions := true // bool | When true, will return only transactions with Failed, Invalid, or Duplicate status. True by default. (optional) (default to true)
 
 	configuration := openapiclient.NewConfiguration()
@@ -372,7 +372,7 @@ Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
 
  **startDate** | **time.Time** | Beginning of date range to show transactions for (inclusive). Must be provided in UTC, and be within 30 days of endDate. | 
- **endDate** | **time.Time** | End of date range to show transactions for (inclusive). Defaults to current date/time if not provided. Must be provided in UTC if specified,              and be within 30 days of startDate. | 
+ **endDate** | **time.Time** | End of date range to show transactions for (inclusive). Defaults to current date/time if not provided. Must be provided in UTC if specified,             and be within 30 days of startDate. | 
  **showOnlyFailedTransactions** | **bool** | When true, will return only transactions with Failed, Invalid, or Duplicate status. True by default. | [default to true]
 
 ### Return type

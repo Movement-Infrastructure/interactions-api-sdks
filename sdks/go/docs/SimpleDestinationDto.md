@@ -6,7 +6,7 @@ Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **Id** | **int32** | Unique identifier for the destination | 
 **Name** | Pointer to **NullableString** | Display name for the destination | [optional] 
-**IsVanDestination** | Pointer to **bool** | Indicator of whether the destination integrates with NGP VAN  and requires an associated VAN External API Key | [optional] 
+**IsVanDestination** | Pointer to **bool** | Indicator of whether the destination integrates with NGP VAN and requires an associated VAN External API Key | [optional] 
 
 ## Methods
 

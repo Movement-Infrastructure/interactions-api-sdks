@@ -26,7 +26,7 @@ from typing_extensions import Self
 
 class DynamicOutcomeDetails(BaseModel):
     """
-    Represents a generic Outcome Details object;  does not have any validation rules or JSON format limitations
+    Represents a generic Outcome Details object; does not have any validation rules or JSON format limitations
     """ # noqa: E501
     operation: Optional[OutcomeDetailOperation] = None
     type: Optional[StrictStr] = Field(default=None, description="This field categorizes the type of detailed outcome information being provided.")

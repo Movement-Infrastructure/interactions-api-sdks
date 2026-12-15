@@ -6,7 +6,7 @@
 | ---- | ---- | ----------- | ----- |
 | **id** | **Integer** | Unique identifier for the destination |  |
 | **name** | **String** | Display name for the destination | [optional] |
-| **is_van_destination** | **Boolean** | Indicator of whether the destination integrates with NGP VAN  and requires an associated VAN External API Key | [optional] |
+| **is_van_destination** | **Boolean** | Indicator of whether the destination integrates with NGP VAN and requires an associated VAN External API Key | [optional] |
 
 ## Example
 

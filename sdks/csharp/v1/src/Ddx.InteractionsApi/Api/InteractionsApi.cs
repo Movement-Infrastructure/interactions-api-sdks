@@ -32,7 +32,7 @@ namespace Ddx.InteractionsApi.Api
         /// Get Exchange pipeline statuses by correlation or interaction ID
         /// </summary>
         /// <remarks>
-        /// Returns Exchange pipeline statuses filtered by either correlationId or interactionId.  Supports cursor-based pagination.
+        /// Returns Exchange pipeline statuses filtered by either correlationId or interactionId. Supports cursor-based pagination.
         /// </remarks>
         /// <exception cref="Ddx.InteractionsApi.Client.ApiException">Thrown when fails to make API call</exception>
         /// <param name="version"></param>
@@ -47,7 +47,7 @@ namespace Ddx.InteractionsApi.Api
         /// Get Exchange pipeline statuses by correlation or interaction ID
         /// </summary>
         /// <remarks>
-        /// Returns Exchange pipeline statuses filtered by either correlationId or interactionId.  Supports cursor-based pagination.
+        /// Returns Exchange pipeline statuses filtered by either correlationId or interactionId. Supports cursor-based pagination.
         /// </remarks>
         /// <exception cref="Ddx.InteractionsApi.Client.ApiException">Thrown when fails to make API call</exception>
         /// <param name="version"></param>
@@ -61,7 +61,7 @@ namespace Ddx.InteractionsApi.Api
         /// Get Exchange pipeline statuses by date range
         /// </summary>
         /// <remarks>
-        /// Returns Exchange pipeline statuses for interactions published within the specified date range.  Supports cursor-based pagination. Maximum date range is 30 days.
+        /// Returns Exchange pipeline statuses for interactions published within the specified date range. Supports cursor-based pagination. Maximum date range is 30 days.
         /// </remarks>
         /// <exception cref="Ddx.InteractionsApi.Client.ApiException">Thrown when fails to make API call</exception>
         /// <param name="version"></param>
@@ -76,7 +76,7 @@ namespace Ddx.InteractionsApi.Api
         /// Get Exchange pipeline statuses by date range
         /// </summary>
         /// <remarks>
-        /// Returns Exchange pipeline statuses for interactions published within the specified date range.  Supports cursor-based pagination. Maximum date range is 30 days.
+        /// Returns Exchange pipeline statuses for interactions published within the specified date range. Supports cursor-based pagination. Maximum date range is 30 days.
         /// </remarks>
         /// <exception cref="Ddx.InteractionsApi.Client.ApiException">Thrown when fails to make API call</exception>
         /// <param name="version"></param>
@@ -115,7 +115,7 @@ namespace Ddx.InteractionsApi.Api
         /// Post interactions data
         /// </summary>
         /// <remarks>
-        /// This endpoint is used to post interactions data to the Interactions API that will be published to Pub/Sub.  A maximum of 100 interactions can be submitted per request.
+        /// This endpoint is used to post interactions data to the Interactions API that will be published to Pub/Sub. A maximum of 100 interactions can be submitted per request.
         /// </remarks>
         /// <exception cref="Ddx.InteractionsApi.Client.ApiException">Thrown when fails to make API call</exception>
         /// <param name="version"></param>
@@ -127,7 +127,7 @@ namespace Ddx.InteractionsApi.Api
         /// Post interactions data
         /// </summary>
         /// <remarks>
-        /// This endpoint is used to post interactions data to the Interactions API that will be published to Pub/Sub.  A maximum of 100 interactions can be submitted per request.
+        /// This endpoint is used to post interactions data to the Interactions API that will be published to Pub/Sub. A maximum of 100 interactions can be submitted per request.
         /// </remarks>
         /// <exception cref="Ddx.InteractionsApi.Client.ApiException">Thrown when fails to make API call</exception>
         /// <param name="version"></param>
@@ -143,7 +143,7 @@ namespace Ddx.InteractionsApi.Api
         /// <exception cref="Ddx.InteractionsApi.Client.ApiException">Thrown when fails to make API call</exception>
         /// <param name="version"></param>
         /// <param name="startDate">Beginning of date range to show transactions for (inclusive). Must be provided in UTC, and be within 30 days of endDate. (optional)</param>
-        /// <param name="endDate">End of date range to show transactions for (inclusive). Defaults to current date/time if not provided. Must be provided in UTC if specified,              and be within 30 days of startDate. (optional)</param>
+        /// <param name="endDate">End of date range to show transactions for (inclusive). Defaults to current date/time if not provided. Must be provided in UTC if specified,             and be within 30 days of startDate. (optional)</param>
         /// <param name="showOnlyFailedTransactions">When true, will return only transactions with Failed, Invalid, or Duplicate status. True by default. (optional, default to true)</param>
         /// <returns>InteractionsExternalApiTransactionDtoGetResponseDto</returns>
         InteractionsExternalApiTransactionDtoGetResponseDto VversionInteractionsTransactionsGet(string version, DateTime? startDate = default(DateTime?), DateTime? endDate = default(DateTime?), bool? showOnlyFailedTransactions = default(bool?));
@@ -157,7 +157,7 @@ namespace Ddx.InteractionsApi.Api
         /// <exception cref="Ddx.InteractionsApi.Client.ApiException">Thrown when fails to make API call</exception>
         /// <param name="version"></param>
         /// <param name="startDate">Beginning of date range to show transactions for (inclusive). Must be provided in UTC, and be within 30 days of endDate. (optional)</param>
-        /// <param name="endDate">End of date range to show transactions for (inclusive). Defaults to current date/time if not provided. Must be provided in UTC if specified,              and be within 30 days of startDate. (optional)</param>
+        /// <param name="endDate">End of date range to show transactions for (inclusive). Defaults to current date/time if not provided. Must be provided in UTC if specified,             and be within 30 days of startDate. (optional)</param>
         /// <param name="showOnlyFailedTransactions">When true, will return only transactions with Failed, Invalid, or Duplicate status. True by default. (optional, default to true)</param>
         /// <returns>ApiResponse of InteractionsExternalApiTransactionDtoGetResponseDto</returns>
         ApiResponse<InteractionsExternalApiTransactionDtoGetResponseDto> VversionInteractionsTransactionsGetWithHttpInfo(string version, DateTime? startDate = default(DateTime?), DateTime? endDate = default(DateTime?), bool? showOnlyFailedTransactions = default(bool?));
@@ -174,7 +174,7 @@ namespace Ddx.InteractionsApi.Api
         /// Get Exchange pipeline statuses by correlation or interaction ID
         /// </summary>
         /// <remarks>
-        /// Returns Exchange pipeline statuses filtered by either correlationId or interactionId.  Supports cursor-based pagination.
+        /// Returns Exchange pipeline statuses filtered by either correlationId or interactionId. Supports cursor-based pagination.
         /// </remarks>
         /// <exception cref="Ddx.InteractionsApi.Client.ApiException">Thrown when fails to make API call</exception>
         /// <param name="version"></param>
@@ -190,7 +190,7 @@ namespace Ddx.InteractionsApi.Api
         /// Get Exchange pipeline statuses by correlation or interaction ID
         /// </summary>
         /// <remarks>
-        /// Returns Exchange pipeline statuses filtered by either correlationId or interactionId.  Supports cursor-based pagination.
+        /// Returns Exchange pipeline statuses filtered by either correlationId or interactionId. Supports cursor-based pagination.
         /// </remarks>
         /// <exception cref="Ddx.InteractionsApi.Client.ApiException">Thrown when fails to make API call</exception>
         /// <param name="version"></param>
@@ -205,7 +205,7 @@ namespace Ddx.InteractionsApi.Api
         /// Get Exchange pipeline statuses by date range
         /// </summary>
         /// <remarks>
-        /// Returns Exchange pipeline statuses for interactions published within the specified date range.  Supports cursor-based pagination. Maximum date range is 30 days.
+        /// Returns Exchange pipeline statuses for interactions published within the specified date range. Supports cursor-based pagination. Maximum date range is 30 days.
         /// </remarks>
         /// <exception cref="Ddx.InteractionsApi.Client.ApiException">Thrown when fails to make API call</exception>
         /// <param name="version"></param>
@@ -221,7 +221,7 @@ namespace Ddx.InteractionsApi.Api
         /// Get Exchange pipeline statuses by date range
         /// </summary>
         /// <remarks>
-        /// Returns Exchange pipeline statuses for interactions published within the specified date range.  Supports cursor-based pagination. Maximum date range is 30 days.
+        /// Returns Exchange pipeline statuses for interactions published within the specified date range. Supports cursor-based pagination. Maximum date range is 30 days.
         /// </remarks>
         /// <exception cref="Ddx.InteractionsApi.Client.ApiException">Thrown when fails to make API call</exception>
         /// <param name="version"></param>
@@ -263,7 +263,7 @@ namespace Ddx.InteractionsApi.Api
         /// Post interactions data
         /// </summary>
         /// <remarks>
-        /// This endpoint is used to post interactions data to the Interactions API that will be published to Pub/Sub.  A maximum of 100 interactions can be submitted per request.
+        /// This endpoint is used to post interactions data to the Interactions API that will be published to Pub/Sub. A maximum of 100 interactions can be submitted per request.
         /// </remarks>
         /// <exception cref="Ddx.InteractionsApi.Client.ApiException">Thrown when fails to make API call</exception>
         /// <param name="version"></param>
@@ -276,7 +276,7 @@ namespace Ddx.InteractionsApi.Api
         /// Post interactions data
         /// </summary>
         /// <remarks>
-        /// This endpoint is used to post interactions data to the Interactions API that will be published to Pub/Sub.  A maximum of 100 interactions can be submitted per request.
+        /// This endpoint is used to post interactions data to the Interactions API that will be published to Pub/Sub. A maximum of 100 interactions can be submitted per request.
         /// </remarks>
         /// <exception cref="Ddx.InteractionsApi.Client.ApiException">Thrown when fails to make API call</exception>
         /// <param name="version"></param>
@@ -293,7 +293,7 @@ namespace Ddx.InteractionsApi.Api
         /// <exception cref="Ddx.InteractionsApi.Client.ApiException">Thrown when fails to make API call</exception>
         /// <param name="version"></param>
         /// <param name="startDate">Beginning of date range to show transactions for (inclusive). Must be provided in UTC, and be within 30 days of endDate. (optional)</param>
-        /// <param name="endDate">End of date range to show transactions for (inclusive). Defaults to current date/time if not provided. Must be provided in UTC if specified,              and be within 30 days of startDate. (optional)</param>
+        /// <param name="endDate">End of date range to show transactions for (inclusive). Defaults to current date/time if not provided. Must be provided in UTC if specified,             and be within 30 days of startDate. (optional)</param>
         /// <param name="showOnlyFailedTransactions">When true, will return only transactions with Failed, Invalid, or Duplicate status. True by default. (optional, default to true)</param>
         /// <param name="cancellationToken">Cancellation Token to cancel the request.</param>
         /// <returns>Task of InteractionsExternalApiTransactionDtoGetResponseDto</returns>
@@ -308,7 +308,7 @@ namespace Ddx.InteractionsApi.Api
         /// <exception cref="Ddx.InteractionsApi.Client.ApiException">Thrown when fails to make API call</exception>
         /// <param name="version"></param>
         /// <param name="startDate">Beginning of date range to show transactions for (inclusive). Must be provided in UTC, and be within 30 days of endDate. (optional)</param>
-        /// <param name="endDate">End of date range to show transactions for (inclusive). Defaults to current date/time if not provided. Must be provided in UTC if specified,              and be within 30 days of startDate. (optional)</param>
+        /// <param name="endDate">End of date range to show transactions for (inclusive). Defaults to current date/time if not provided. Must be provided in UTC if specified,             and be within 30 days of startDate. (optional)</param>
         /// <param name="showOnlyFailedTransactions">When true, will return only transactions with Failed, Invalid, or Duplicate status. True by default. (optional, default to true)</param>
         /// <param name="cancellationToken">Cancellation Token to cancel the request.</param>
         /// <returns>Task of ApiResponse (InteractionsExternalApiTransactionDtoGetResponseDto)</returns>
@@ -527,7 +527,7 @@ namespace Ddx.InteractionsApi.Api
         }
 
         /// <summary>
-        /// Get Exchange pipeline statuses by correlation or interaction ID Returns Exchange pipeline statuses filtered by either correlationId or interactionId.  Supports cursor-based pagination.
+        /// Get Exchange pipeline statuses by correlation or interaction ID Returns Exchange pipeline statuses filtered by either correlationId or interactionId. Supports cursor-based pagination.
         /// </summary>
         /// <exception cref="Ddx.InteractionsApi.Client.ApiException">Thrown when fails to make API call</exception>
         /// <param name="version"></param>
@@ -543,7 +543,7 @@ namespace Ddx.InteractionsApi.Api
         }
 
         /// <summary>
-        /// Get Exchange pipeline statuses by correlation or interaction ID Returns Exchange pipeline statuses filtered by either correlationId or interactionId.  Supports cursor-based pagination.
+        /// Get Exchange pipeline statuses by correlation or interaction ID Returns Exchange pipeline statuses filtered by either correlationId or interactionId. Supports cursor-based pagination.
         /// </summary>
         /// <exception cref="Ddx.InteractionsApi.Client.ApiException">Thrown when fails to make API call</exception>
         /// <param name="version"></param>
@@ -614,7 +614,7 @@ namespace Ddx.InteractionsApi.Api
         }
 
         /// <summary>
-        /// Get Exchange pipeline statuses by correlation or interaction ID Returns Exchange pipeline statuses filtered by either correlationId or interactionId.  Supports cursor-based pagination.
+        /// Get Exchange pipeline statuses by correlation or interaction ID Returns Exchange pipeline statuses filtered by either correlationId or interactionId. Supports cursor-based pagination.
         /// </summary>
         /// <exception cref="Ddx.InteractionsApi.Client.ApiException">Thrown when fails to make API call</exception>
         /// <param name="version"></param>
@@ -631,7 +631,7 @@ namespace Ddx.InteractionsApi.Api
         }
 
         /// <summary>
-        /// Get Exchange pipeline statuses by correlation or interaction ID Returns Exchange pipeline statuses filtered by either correlationId or interactionId.  Supports cursor-based pagination.
+        /// Get Exchange pipeline statuses by correlation or interaction ID Returns Exchange pipeline statuses filtered by either correlationId or interactionId. Supports cursor-based pagination.
         /// </summary>
         /// <exception cref="Ddx.InteractionsApi.Client.ApiException">Thrown when fails to make API call</exception>
         /// <param name="version"></param>
@@ -706,7 +706,7 @@ namespace Ddx.InteractionsApi.Api
         }
 
         /// <summary>
-        /// Get Exchange pipeline statuses by date range Returns Exchange pipeline statuses for interactions published within the specified date range.  Supports cursor-based pagination. Maximum date range is 30 days.
+        /// Get Exchange pipeline statuses by date range Returns Exchange pipeline statuses for interactions published within the specified date range. Supports cursor-based pagination. Maximum date range is 30 days.
         /// </summary>
         /// <exception cref="Ddx.InteractionsApi.Client.ApiException">Thrown when fails to make API call</exception>
         /// <param name="version"></param>
@@ -722,7 +722,7 @@ namespace Ddx.InteractionsApi.Api
         }
 
         /// <summary>
-        /// Get Exchange pipeline statuses by date range Returns Exchange pipeline statuses for interactions published within the specified date range.  Supports cursor-based pagination. Maximum date range is 30 days.
+        /// Get Exchange pipeline statuses by date range Returns Exchange pipeline statuses for interactions published within the specified date range. Supports cursor-based pagination. Maximum date range is 30 days.
         /// </summary>
         /// <exception cref="Ddx.InteractionsApi.Client.ApiException">Thrown when fails to make API call</exception>
         /// <param name="version"></param>
@@ -793,7 +793,7 @@ namespace Ddx.InteractionsApi.Api
         }
 
         /// <summary>
-        /// Get Exchange pipeline statuses by date range Returns Exchange pipeline statuses for interactions published within the specified date range.  Supports cursor-based pagination. Maximum date range is 30 days.
+        /// Get Exchange pipeline statuses by date range Returns Exchange pipeline statuses for interactions published within the specified date range. Supports cursor-based pagination. Maximum date range is 30 days.
         /// </summary>
         /// <exception cref="Ddx.InteractionsApi.Client.ApiException">Thrown when fails to make API call</exception>
         /// <param name="version"></param>
@@ -810,7 +810,7 @@ namespace Ddx.InteractionsApi.Api
         }
 
         /// <summary>
-        /// Get Exchange pipeline statuses by date range Returns Exchange pipeline statuses for interactions published within the specified date range.  Supports cursor-based pagination. Maximum date range is 30 days.
+        /// Get Exchange pipeline statuses by date range Returns Exchange pipeline statuses for interactions published within the specified date range. Supports cursor-based pagination. Maximum date range is 30 days.
         /// </summary>
         /// <exception cref="Ddx.InteractionsApi.Client.ApiException">Thrown when fails to make API call</exception>
         /// <param name="version"></param>
@@ -1034,7 +1034,7 @@ namespace Ddx.InteractionsApi.Api
         }
 
         /// <summary>
-        /// Post interactions data This endpoint is used to post interactions data to the Interactions API that will be published to Pub/Sub.  A maximum of 100 interactions can be submitted per request.
+        /// Post interactions data This endpoint is used to post interactions data to the Interactions API that will be published to Pub/Sub. A maximum of 100 interactions can be submitted per request.
         /// </summary>
         /// <exception cref="Ddx.InteractionsApi.Client.ApiException">Thrown when fails to make API call</exception>
         /// <param name="version"></param>
@@ -1047,7 +1047,7 @@ namespace Ddx.InteractionsApi.Api
         }
 
         /// <summary>
-        /// Post interactions data This endpoint is used to post interactions data to the Interactions API that will be published to Pub/Sub.  A maximum of 100 interactions can be submitted per request.
+        /// Post interactions data This endpoint is used to post interactions data to the Interactions API that will be published to Pub/Sub. A maximum of 100 interactions can be submitted per request.
         /// </summary>
         /// <exception cref="Ddx.InteractionsApi.Client.ApiException">Thrown when fails to make API call</exception>
         /// <param name="version"></param>
@@ -1103,7 +1103,7 @@ namespace Ddx.InteractionsApi.Api
         }
 
         /// <summary>
-        /// Post interactions data This endpoint is used to post interactions data to the Interactions API that will be published to Pub/Sub.  A maximum of 100 interactions can be submitted per request.
+        /// Post interactions data This endpoint is used to post interactions data to the Interactions API that will be published to Pub/Sub. A maximum of 100 interactions can be submitted per request.
         /// </summary>
         /// <exception cref="Ddx.InteractionsApi.Client.ApiException">Thrown when fails to make API call</exception>
         /// <param name="version"></param>
@@ -1117,7 +1117,7 @@ namespace Ddx.InteractionsApi.Api
         }
 
         /// <summary>
-        /// Post interactions data This endpoint is used to post interactions data to the Interactions API that will be published to Pub/Sub.  A maximum of 100 interactions can be submitted per request.
+        /// Post interactions data This endpoint is used to post interactions data to the Interactions API that will be published to Pub/Sub. A maximum of 100 interactions can be submitted per request.
         /// </summary>
         /// <exception cref="Ddx.InteractionsApi.Client.ApiException">Thrown when fails to make API call</exception>
         /// <param name="version"></param>
@@ -1182,7 +1182,7 @@ namespace Ddx.InteractionsApi.Api
         /// <exception cref="Ddx.InteractionsApi.Client.ApiException">Thrown when fails to make API call</exception>
         /// <param name="version"></param>
         /// <param name="startDate">Beginning of date range to show transactions for (inclusive). Must be provided in UTC, and be within 30 days of endDate. (optional)</param>
-        /// <param name="endDate">End of date range to show transactions for (inclusive). Defaults to current date/time if not provided. Must be provided in UTC if specified,              and be within 30 days of startDate. (optional)</param>
+        /// <param name="endDate">End of date range to show transactions for (inclusive). Defaults to current date/time if not provided. Must be provided in UTC if specified,             and be within 30 days of startDate. (optional)</param>
         /// <param name="showOnlyFailedTransactions">When true, will return only transactions with Failed, Invalid, or Duplicate status. True by default. (optional, default to true)</param>
         /// <returns>InteractionsExternalApiTransactionDtoGetResponseDto</returns>
         public InteractionsExternalApiTransactionDtoGetResponseDto VversionInteractionsTransactionsGet(string version, DateTime? startDate = default(DateTime?), DateTime? endDate = default(DateTime?), bool? showOnlyFailedTransactions = default(bool?))
@@ -1197,7 +1197,7 @@ namespace Ddx.InteractionsApi.Api
         /// <exception cref="Ddx.InteractionsApi.Client.ApiException">Thrown when fails to make API call</exception>
         /// <param name="version"></param>
         /// <param name="startDate">Beginning of date range to show transactions for (inclusive). Must be provided in UTC, and be within 30 days of endDate. (optional)</param>
-        /// <param name="endDate">End of date range to show transactions for (inclusive). Defaults to current date/time if not provided. Must be provided in UTC if specified,              and be within 30 days of startDate. (optional)</param>
+        /// <param name="endDate">End of date range to show transactions for (inclusive). Defaults to current date/time if not provided. Must be provided in UTC if specified,             and be within 30 days of startDate. (optional)</param>
         /// <param name="showOnlyFailedTransactions">When true, will return only transactions with Failed, Invalid, or Duplicate status. True by default. (optional, default to true)</param>
         /// <returns>ApiResponse of InteractionsExternalApiTransactionDtoGetResponseDto</returns>
         public Ddx.InteractionsApi.Client.ApiResponse<InteractionsExternalApiTransactionDtoGetResponseDto> VversionInteractionsTransactionsGetWithHttpInfo(string version, DateTime? startDate = default(DateTime?), DateTime? endDate = default(DateTime?), bool? showOnlyFailedTransactions = default(bool?))
@@ -1263,7 +1263,7 @@ namespace Ddx.InteractionsApi.Api
         /// <exception cref="Ddx.InteractionsApi.Client.ApiException">Thrown when fails to make API call</exception>
         /// <param name="version"></param>
         /// <param name="startDate">Beginning of date range to show transactions for (inclusive). Must be provided in UTC, and be within 30 days of endDate. (optional)</param>
-        /// <param name="endDate">End of date range to show transactions for (inclusive). Defaults to current date/time if not provided. Must be provided in UTC if specified,              and be within 30 days of startDate. (optional)</param>
+        /// <param name="endDate">End of date range to show transactions for (inclusive). Defaults to current date/time if not provided. Must be provided in UTC if specified,             and be within 30 days of startDate. (optional)</param>
         /// <param name="showOnlyFailedTransactions">When true, will return only transactions with Failed, Invalid, or Duplicate status. True by default. (optional, default to true)</param>
         /// <param name="cancellationToken">Cancellation Token to cancel the request.</param>
         /// <returns>Task of InteractionsExternalApiTransactionDtoGetResponseDto</returns>
@@ -1279,7 +1279,7 @@ namespace Ddx.InteractionsApi.Api
         /// <exception cref="Ddx.InteractionsApi.Client.ApiException">Thrown when fails to make API call</exception>
         /// <param name="version"></param>
         /// <param name="startDate">Beginning of date range to show transactions for (inclusive). Must be provided in UTC, and be within 30 days of endDate. (optional)</param>
-        /// <param name="endDate">End of date range to show transactions for (inclusive). Defaults to current date/time if not provided. Must be provided in UTC if specified,              and be within 30 days of startDate. (optional)</param>
+        /// <param name="endDate">End of date range to show transactions for (inclusive). Defaults to current date/time if not provided. Must be provided in UTC if specified,             and be within 30 days of startDate. (optional)</param>
         /// <param name="showOnlyFailedTransactions">When true, will return only transactions with Failed, Invalid, or Duplicate status. True by default. (optional, default to true)</param>
         /// <param name="cancellationToken">Cancellation Token to cancel the request.</param>
         /// <returns>Task of ApiResponse (InteractionsExternalApiTransactionDtoGetResponseDto)</returns>
