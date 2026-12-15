@@ -28,7 +28,7 @@ class ActivistCode(BaseModel):
     """
     ActivistCode
     """ # noqa: E501
-    activist_code_id: Optional[StrictStr] = Field(default=None, description="Unique identifier for an activist code;  the value may be retrieved from the system that sourced the activist code", alias="activistCodeId")
+    activist_code_id: Optional[StrictStr] = Field(default=None, description="Unique identifier for an activist code; the value may be retrieved from the system that sourced the activist code", alias="activistCodeId")
     text: Annotated[str, Field(min_length=1, strict=True)] = Field(description="The question or information prompted during the interaction")
     __properties: ClassVar[List[str]] = ["activistCodeId", "text"]
 

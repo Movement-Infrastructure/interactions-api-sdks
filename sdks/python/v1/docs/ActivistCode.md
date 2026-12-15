@@ -5,7 +5,7 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**activist_code_id** | **str** | Unique identifier for an activist code;  the value may be retrieved from the system that sourced the activist code | [optional] 
+**activist_code_id** | **str** | Unique identifier for an activist code; the value may be retrieved from the system that sourced the activist code | [optional] 
 **text** | **str** | The question or information prompted during the interaction | 
 
 ## Example

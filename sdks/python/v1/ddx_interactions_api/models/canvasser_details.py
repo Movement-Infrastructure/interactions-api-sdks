@@ -28,8 +28,8 @@ class CanvasserDetails(BaseModel):
     """
     Represents canvasser details for the individual who conducted the outreach attempt.
     """ # noqa: E501
-    type: Annotated[str, Field(min_length=1, strict=True)] = Field(description="Type of the canvasser identifier specified in 'id'.  Required when Canvasser is provided.")
-    id: Annotated[str, Field(min_length=1, strict=True)] = Field(description="The actual canvasser identifier used during the outreach attempt.  Examples: user ID, employee number, volunteer ID, etc.  Required when Canvasser is provided.")
+    type: Annotated[str, Field(min_length=1, strict=True)] = Field(description="Type of the canvasser identifier specified in 'id'. Required when Canvasser is provided.")
+    id: Annotated[str, Field(min_length=1, strict=True)] = Field(description="The actual canvasser identifier used during the outreach attempt. Examples: user ID, employee number, volunteer ID, etc. Required when Canvasser is provided.")
     __properties: ClassVar[List[str]] = ["type", "id"]
 
     model_config = ConfigDict(

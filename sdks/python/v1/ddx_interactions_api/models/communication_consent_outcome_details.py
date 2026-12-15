@@ -28,7 +28,7 @@ class CommunicationConsentOutcomeDetails(BaseModel):
     """
     Represents a communication consent response (\"opted_in\" or \"opted_out\").
     """ # noqa: E501
-    operation: Optional[StrictStr] = Field(default=None, description="Describes whether this outcome detail is being created, deleted, or updated. Which operations are accepted varies by outcome type. Defaults to create.")
+    operation: Optional[StrictStr] = Field(default=None, description="Describes whether this outcome detail is being created, deleted, or updated. Defaults to create.")
     type: Optional[StrictStr] = Field(default=None, description="This field categorizes the type of detailed outcome information being provided.")
     value: CommunicationConsent
     __properties: ClassVar[List[str]] = ["operation", "type", "value"]
