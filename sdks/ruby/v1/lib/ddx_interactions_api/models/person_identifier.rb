@@ -16,10 +16,10 @@ require 'time'
 module DdxInteractionsApi
   # Represents a person involved in an interaction, including their identifier and optional contact information.
   class PersonIdentifier
-    # A primary identifier for tracking individual voters. This can be an integer (e.g. for DNC person_ids),  a string (for UUIDs, phone numbers), or other identifier formats depending on the source system.  Used to link voter records across different data sources and track in-state voter history over time.
+    # A primary identifier for tracking individual voters. This can be an integer (e.g. for DNC person_ids), a string (for UUIDs, phone numbers), or other identifier formats depending on the source system. Used to link voter records across different data sources and track in-state voter history over time.
     attr_accessor :id
 
-    # Type of identifier or source system that generated the id.  Examples include \"VAN\", \"phone\", \"slimCRM\", \"DNC\", \"SOS\", etc.   This field indicates the origin or authority of the person identifier.
+    # Type of identifier or source system that generated the id. Examples include \"VAN\", \"phone\", \"slimCRM\", \"DNC\", \"SOS\", etc.  This field indicates the origin or authority of the person identifier.
     attr_accessor :type
 
     # Attribute mapping from ruby-style variable name to JSON key.

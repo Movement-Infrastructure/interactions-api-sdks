@@ -17,7 +17,7 @@ All URIs are relative to *https://api.movementinfrastructure.org*
 
 Get Exchange pipeline statuses by correlation or interaction ID
 
-Returns Exchange pipeline statuses filtered by either correlationId or interactionId.  Supports cursor-based pagination.
+Returns Exchange pipeline statuses filtered by either correlationId or interactionId. Supports cursor-based pagination.
 
 ### Examples
 
@@ -97,7 +97,7 @@ end
 
 Get Exchange pipeline statuses by date range
 
-Returns Exchange pipeline statuses for interactions published within the specified date range.  Supports cursor-based pagination. Maximum date range is 30 days.
+Returns Exchange pipeline statuses for interactions published within the specified date range. Supports cursor-based pagination. Maximum date range is 30 days.
 
 ### Examples
 
@@ -253,7 +253,7 @@ end
 
 Post interactions data
 
-This endpoint is used to post interactions data to the Interactions API that will be published to Pub/Sub.  A maximum of 100 interactions can be submitted per request.
+This endpoint is used to post interactions data to the Interactions API that will be published to Pub/Sub. A maximum of 100 interactions can be submitted per request.
 
 ### Examples
 
@@ -345,7 +345,7 @@ api_instance = DdxInteractionsApi::InteractionsApi.new
 version = 'version_example' # String | 
 opts = {
   start_date: Time.parse('2013-10-20T19:20:30+01:00'), # Time | Beginning of date range to show transactions for (inclusive). Must be provided in UTC, and be within 30 days of endDate.
-  end_date: Time.parse('2013-10-20T19:20:30+01:00'), # Time | End of date range to show transactions for (inclusive). Defaults to current date/time if not provided. Must be provided in UTC if specified,              and be within 30 days of startDate.
+  end_date: Time.parse('2013-10-20T19:20:30+01:00'), # Time | End of date range to show transactions for (inclusive). Defaults to current date/time if not provided. Must be provided in UTC if specified,             and be within 30 days of startDate.
   show_only_failed_transactions: true # Boolean | When true, will return only transactions with Failed, Invalid, or Duplicate status. True by default.
 }
 
@@ -382,7 +382,7 @@ end
 | ---- | ---- | ----------- | ----- |
 | **version** | **String** |  | [default to &#39;1&#39;] |
 | **start_date** | **Time** | Beginning of date range to show transactions for (inclusive). Must be provided in UTC, and be within 30 days of endDate. | [optional] |
-| **end_date** | **Time** | End of date range to show transactions for (inclusive). Defaults to current date/time if not provided. Must be provided in UTC if specified,              and be within 30 days of startDate. | [optional] |
+| **end_date** | **Time** | End of date range to show transactions for (inclusive). Defaults to current date/time if not provided. Must be provided in UTC if specified,             and be within 30 days of startDate. | [optional] |
 | **show_only_failed_transactions** | **Boolean** | When true, will return only transactions with Failed, Invalid, or Duplicate status. True by default. | [optional][default to true] |
 
 ### Return type

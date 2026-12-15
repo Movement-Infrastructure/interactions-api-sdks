@@ -16,7 +16,7 @@ require 'time'
 module DdxInteractionsApi
   # Represents a communication consent response (\"opted_in\" or \"opted_out\").
   class CommunicationConsentOutcomeDetails
-    # Describes whether this outcome detail is being created, deleted, or updated. Which operations are accepted varies by outcome type. Defaults to create.
+    # Describes whether this outcome detail is being created, deleted, or updated. Defaults to create.
     attr_accessor :operation
 
     # This field categorizes the type of detailed outcome information being provided.

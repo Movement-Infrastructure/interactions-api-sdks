@@ -14,7 +14,7 @@ require 'date'
 require 'time'
 
 module DdxInteractionsApi
-  # Represents a generic Outcome Details object;  does not have any validation rules or JSON format limitations
+  # Represents a generic Outcome Details object; does not have any validation rules or JSON format limitations
   class DynamicOutcomeDetails
     attr_accessor :operation
 
