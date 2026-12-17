@@ -115,6 +115,61 @@ class InteractionDtoOutcomesDetailedInner(BaseModel):
         error_messages = []
         match = 0
 
+        # use oneOf discriminator to lookup the data type
+        _data_type = json.loads(json_str).get("type")
+        if not _data_type:
+            raise ValueError("Failed to lookup data type from the field `type` in the input.")
+
+        # check if data type is `ActivistCodeOutcomeDetails`
+        if _data_type == "activist_code":
+            instance.actual_instance = ActivistCodeOutcomeDetails.from_json(json_str)
+            return instance
+
+        # check if data type is `CommunicationConsentOutcomeDetails`
+        if _data_type == "communication_consent":
+            instance.actual_instance = CommunicationConsentOutcomeDetails.from_json(json_str)
+            return instance
+
+        # check if data type is `EventSignupOutcomeDetails`
+        if _data_type == "event_signup":
+            instance.actual_instance = EventSignupOutcomeDetails.from_json(json_str)
+            return instance
+
+        # check if data type is `DynamicOutcomeDetails`
+        if _data_type == "example_type":
+            instance.actual_instance = DynamicOutcomeDetails.from_json(json_str)
+            return instance
+
+        # check if data type is `SurveyResponseOutcomeDetails`
+        if _data_type == "survey_response":
+            instance.actual_instance = SurveyResponseOutcomeDetails.from_json(json_str)
+            return instance
+
+        # check if data type is `ActivistCodeOutcomeDetails`
+        if _data_type == "ActivistCodeOutcomeDetails":
+            instance.actual_instance = ActivistCodeOutcomeDetails.from_json(json_str)
+            return instance
+
+        # check if data type is `CommunicationConsentOutcomeDetails`
+        if _data_type == "CommunicationConsentOutcomeDetails":
+            instance.actual_instance = CommunicationConsentOutcomeDetails.from_json(json_str)
+            return instance
+
+        # check if data type is `DynamicOutcomeDetails`
+        if _data_type == "DynamicOutcomeDetails":
+            instance.actual_instance = DynamicOutcomeDetails.from_json(json_str)
+            return instance
+
+        # check if data type is `EventSignupOutcomeDetails`
+        if _data_type == "EventSignupOutcomeDetails":
+            instance.actual_instance = EventSignupOutcomeDetails.from_json(json_str)
+            return instance
+
+        # check if data type is `SurveyResponseOutcomeDetails`
+        if _data_type == "SurveyResponseOutcomeDetails":
+            instance.actual_instance = SurveyResponseOutcomeDetails.from_json(json_str)
+            return instance
+
         # deserialize data into ActivistCodeOutcomeDetails
         try:
             instance.actual_instance = ActivistCodeOutcomeDetails.from_json(json_str)
