@@ -97,6 +97,31 @@ class InteractionDtoChannel(BaseModel):
         error_messages = []
         match = 0
 
+        # use oneOf discriminator to lookup the data type
+        _data_type = json.loads(json_str).get("type")
+        if not _data_type:
+            raise ValueError("Failed to lookup data type from the field `type` in the input.")
+
+        # check if data type is `AddressChannelDetails`
+        if _data_type == "address":
+            instance.actual_instance = AddressChannelDetails.from_json(json_str)
+            return instance
+
+        # check if data type is `DynamicChannelDetails`
+        if _data_type == "example_type":
+            instance.actual_instance = DynamicChannelDetails.from_json(json_str)
+            return instance
+
+        # check if data type is `AddressChannelDetails`
+        if _data_type == "AddressChannelDetails":
+            instance.actual_instance = AddressChannelDetails.from_json(json_str)
+            return instance
+
+        # check if data type is `DynamicChannelDetails`
+        if _data_type == "DynamicChannelDetails":
+            instance.actual_instance = DynamicChannelDetails.from_json(json_str)
+            return instance
+
         # deserialize data into AddressChannelDetails
         try:
             instance.actual_instance = AddressChannelDetails.from_json(json_str)

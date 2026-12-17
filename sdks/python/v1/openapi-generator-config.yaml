@@ -31,3 +31,8 @@ packageUrl: https://github.com/Movement-Infrastructure/interactions-api-sdks
 globalProperties:
   apiTests: "false"
   modelTests: "false"
+
+# Without this, we get errors for types like OutcomeDetails with a type discriminator,
+# since matches to a specific named type (e.g. SurveyResponseOutcomeDetails) also match
+# the fallback type, causing a "multiple matches found" error
+useOneOfDiscriminatorLookup: true
