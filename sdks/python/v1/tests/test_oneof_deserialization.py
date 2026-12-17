@@ -43,10 +43,10 @@ from ddx_interactions_api.models.interaction_dto_outcomes_detailed_inner import 
 )
 def test_from_dict_picks_the_class_for_the_type(model, payload, expected_class):
     # test instances of classes that have a type discriminator, to confirm that they resolve to the expected concrete (or fallback) type
-    # - Channel with recognized type (address) -> AddressChannelDetails;
-    # - Channel with unrecognized type -> DynamicChannelDetails;
-    # - Outcome Details with recognized type (survey_response) -> SurveyResponseOutcomeDetails;
-    # - Outcome Details with unrecognized type -> DynamicOutcomeDetails.
+    # - Channel with recognized type (address) -> AddressChannelDetails
+    # - Channel with unrecognized type -> DynamicChannelDetails
+    # - Outcome Details with recognized type (survey_response) -> SurveyResponseOutcomeDetails
+    # - Outcome Details with unrecognized type -> DynamicOutcomeDetails
     result = model.from_dict(payload)
 
     actual_class = type(result.actual_instance).__name__
